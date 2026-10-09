@@ -1,0 +1,13 @@
+# FPGA项目统一配置与工作流
+- 根目录AGENTS.md是唯一项目指导，按需读取本目录rules/*.md；全文≤200行。
+- .agents/skills/<技能名>/SKILL.md为可发现技能，skills/*.md仅提供导航，不重复注册。
+- rules/*.md是主题指导；agents/、commands/是手动读取的职责和流程，不自动注册子代理或斜杠命令。
+- settings.json是项目策略说明，不是Codex原生权限解析入口。
+- config.toml保留原配置作为参考；Codex不自动从.agents/config.toml加载原生项目配置。
+- rules/fpga-exec.rules保留原生命令策略格式，但在此目录不宣称自动生效；可用codex execpolicy check --rules显式校验。
+- 命令前缀策略不能限制任意脚本的全部副作用，硬件/介质操作及projects同步仍依靠工作流确认和宿主权限。
+- 未改动全局配置或项目信任状态；目录合并不扩大执行权限。
+- TD工具默认路径E:/Anlogic/TD6.2.1，优先支持显式路径或ANLOGIC_TD_HOME；未知参数按本机SWUG105核实。
+- 原目录已合并并移除；原文件和修改前技能/指导保存在temp/agent_dirs_merge_backup。
+- 合并映射和验证见temp/AGENT_DIRS_MERGE_CHANGES.md及AGENT_DIRS_MERGE_MAP.csv。
+- 面向用户的讲解保存于explain/，阅读入口为explain/README.md；写作与归档约定见rules/explanations.md。

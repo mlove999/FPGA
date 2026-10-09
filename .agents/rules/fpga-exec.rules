@@ -1,0 +1,9 @@
+# 原生命令前缀策略。不会覆盖宿主/管理员限制。
+# 参数脚本可包含副作用，因此不无条件allow TD/Tcl/PowerShell。
+prefix_rule(pattern = ["git", "diff"], decision = "allow")
+prefix_rule(pattern = ["git", "status"], decision = "allow")
+prefix_rule(pattern = ["git", "log"], decision = "allow")
+prefix_rule(pattern = ["E:\\Anlogic\\TD6.2.1\\bin\\td_commands_prompt.exe"], decision = "prompt")
+prefix_rule(pattern = ["E:\\Anlogic\\TD6.2.1\\bin\\td.exe"], decision = "prompt")
+prefix_rule(pattern = ["format"], decision = "forbidden")
+prefix_rule(pattern = ["diskpart"], decision = "forbidden")

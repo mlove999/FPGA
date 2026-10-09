@@ -1,0 +1,38 @@
+{
+  "player": {
+    "setup_wns_ns": 1.808,
+    "hold_wns_ns": 0.003,
+    "sta_coverage": "99.85%",
+    "bit": "E:\\Desktop\\FPGA\\temp\\baseline_hdmi\\m0_candidate\\build\\player\\m0_player.bit",
+    "bit_sha256": "9134bbb8eaa79974ee1f9d8f2c5c422ad6227ef04bd6239f70a442dba06b9642",
+    "input_hashes_verified": true
+  },
+  "simulation": [
+    "PASS audio: 48000 samples/s, 520/521 cycles; video: exact 640-pixel TLAST/SOF\r",
+    "PASS bundled buffer handoff only at frame boundary\r",
+    "PASS player ownership, completion handshake, debounce, next, autoplay and error/reset\r",
+    "PASS SPI mode3, 6.25MHz at 25MHz control, MOSI/MISO, 60ns card response delay\r",
+    "PASS FAT32 fragmented file, RGB ordering, all 307200 pixels and FIFO backpressure\r",
+    "PASS MBR FAT32 partition scan\r",
+    "PASS FAT32 mount rejection case 2 error 4\r",
+    "PASS BMP rejection case 3 error 7\r",
+    "PASS FAT32 mount rejection case 4 error 2\r",
+    "PASS FAT32 mount rejection case 5 error 1\r",
+    "PASS BMP rejection case 6 error 6\r"
+  ],
+  "build_scripts": {
+    "build.tcl": "ab4101ac17ad8e762b4899bd9a124709800d2c3352d186708ba7eaad7c8bb864",
+    "build_direct.tcl": "d0ed9a549f7019aba0ef7cedd4d69033d826de4f076a3df7bd4e7266c91c1580",
+    "inspect_gate.tcl": "1f5d9e31566e7121f0f3ec823e03697015eb3829923ddd44ddc25d5a42de0f9a",
+    "inspect_timing_help.tcl": "5803c32cf497f8a77df6c6e573f99ff3e03da69eb74eec2e41790eac4f4c3618",
+    "io_timing.tcl": "19e8318312ebf36ea81ccb79ca74ab1a83f601e9993cac1badc2abf4f4d7b646",
+    "sources.tcl": "efc02ddf9b59386861b93c4feb3999f98a0480a48eaa718b9d82fca013ddd697"
+  },
+  "limits": [
+    "No board download, Flash or TF writes",
+    "Encrypted HDMI/SDRAM end-to-end simulation not performed",
+    "STA coverage is not 100%; asynchronous board controls and physical IO require board validation",
+    "SPI MISO has a 20ns internal budget after reserving 60ns card/board response; budget not STA verified, actual 128GB card unqualified"
+  ],
+  "cleanup": "Player-only formal project; diagnostic files archived in temp/hdmi_multimedia_cleanup; RTL and tested player bit unchanged."
+}

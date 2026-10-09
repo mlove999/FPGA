@@ -1,0 +1,14 @@
+# FPGA 配置参考；迁至.agents后不是Codex自动加载的项目配置。
+# 不修改全局配置；需要应用原生设置时另行确认实际支持的加载方式。
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+developer_instructions = """
+默认中文。此项目为2026安路赛道赛题1，HX4S20/EG4S20BG256，TD6.2.1。
+开始FPGA任务时读取 .agents/rules/project-layout.md；按任务读取该目录其他主题规则。
+赛题证据及差异见 reference/INDEX.md，实际引脚只能以HX4S20主板资料交叉验证。
+工程开发、构建与仿真仅在temp内；同步到projects需用户明确批准具体内容。
+下载到板卡、烧写Flash、写入TF卡需分别确认目标、内容与影响。
+外部资料源只读，reference为原始参考，不直接运行其写盘脚本。
+唯一项目指导文件为根目录AGENTS.md；开始任务先读取该文件和相关主题规则。
+.agents/agents与commands是手动读取的工作流，不代表已注册代理或斜杠命令。
+"""

@@ -1,0 +1,13 @@
+# 工程目录与流转
+- projects/：经用户批准的正式工程与配套素材；包含hdmi_multimedia初始基础播放器及独立tf_test_media测试包。不得因后续验证通过就自行同步。构建输出仍放temp/。
+- temp/：新代码、迁移后的参考工程、testbench、TD运行目录、报告及中间产物。
+- reference/：原始参考、归档索引与来源映射；复制到temp后才修复参考工程。
+- explain/：面向用户的原理、代码和流程讲解，入口explain/README.md；具体写作约定见.agents/rules/explanations.md。
+- .agents/：项目配置、主题规则和手动工作流；.agents/skills/：项目技能入口。
+- 每个候选工程建议 temp/<工程名>/{rtl,tb,constraints,ip,scripts,build,reports}；保留.al相对依赖即可，不强制迁移官方树形。
+- 构建输出必须落在候选工程build内；先检查.al路径、Tcl输出目录及IP初始化路径。
+- 自编写脚本从自身位置定位项目根目录；TD路径由显式参数或环境变量ANLOGIC_TD_HOME配置，缺省可用E:/Anlogic/TD6.2.1。
+- 源A E:/Desktop/HX4S20_Contest_202606、源B E:/Desktop/EG4S20只读。
+- 新资料追加来源、SHA256及取舍理由；保持reference/INDEX.md与MANIFEST.csv一致。
+- temp→projects申请需列出文件、验证证据和已知问题；用户批准后仅同步批准范围。
+- 引用规则及资料优先写项目相对路径；不得自动清理源目录或TF卡。

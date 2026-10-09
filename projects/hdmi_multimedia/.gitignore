@@ -1,0 +1,7 @@
+/build/
+/reports/
+/scripts/sources.tcl
+/project/*_Runs/
+/project/log/
+/project/.lock.f
+__pycache__/

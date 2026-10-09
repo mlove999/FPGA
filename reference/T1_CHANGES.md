@@ -1,0 +1,369 @@
+# T1 变更清单
+
+未修改外部源；codes、AGENT.md及.codex未修改。现有两份赛题文件仅移动分类，内容保持。
+
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/0_cnt1s/cnt1s.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/0_cnt1s/cnt1s.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/0_cnt1s/cnt1s.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/1_breath_led/breath_led.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/1_breath_led/breath_led.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/1_breath_led/breath_led.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/10_PLL_TEST/AAA.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/10_PLL_TEST/al_ip/PL.ipc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/10_PLL_TEST/al_ip/PL.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/10_PLL_TEST/al_ip/PL.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/10_PLL_TEST/al_ip/PLL.ipc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/10_PLL_TEST/al_ip/PLL.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/10_PLL_TEST/al_ip/PLL.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/10_PLL_TEST/PLL.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/10_PLL_TEST/PLL_TEST.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/A.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/clkdiv.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/cnt8.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/DECL7S.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/DECL7SH.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/DI_TRemble.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/DI_TRemble.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/ERZP.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/MUX21a.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/MUX21B.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/11_Di_TRemble/sm_scnt.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/16_uart_rs232/uart_rx.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/16_uart_rs232/uart_test.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/16_uart_rs232/uart_test.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/16_uart_rs232/uart_test.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/16_uart_rs232/uart_tx.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/al_ip/afifo_8i_32o_1024.ipc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/al_ip/afifo_8i_32o_1024.tcl`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/al_ip/afifo_8i_32o_1024.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/al_ip/sys_pll.ipc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/al_ip/sys_pll.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/al_ip/sys_pll.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/ax_debounce.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/sd_card_audido.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/sd_card_audido.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/sd_card_cmd.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/sd_card_sec_read_write.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/sd_card_test.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/sd_card_top.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/seg_decoder.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/seg_scan.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/spi_master.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/音乐/方圆几里.wav`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/音乐/逃跑计划 - 夜空中最亮的星.wav`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/18_sd_card_audio/音乐/许巍 - 执着.wav`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/2_key_led/AA.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/2_key_led/key_led.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/2_key_led/key_led.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/doc/APUG004_HDMI发送显示.docx`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/doc/APUG004_HDMI发送显示.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/prj/al_ip/clk_wize.ipc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/prj/al_ip/clk_wize.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/prj/al_ip/clk_wize.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/prj/al_ip/tx_pll.ipc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/prj/al_ip/tx_pll.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/prj/al_ip/tx_pll_sim.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/prj/hdmi_top1.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/prj/hdmi_tx_display.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/prj/SchematicImage.png`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/adc_sdc/hdmi.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/adc_sdc/hdmi_ph1.sdc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/DVITransmitter.enc.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/SerializerN_1_lvds.enc.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/SerializerN_1_lvds_dat.enc.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/TMDSEncoder.enc.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/video_tpg_1024768.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/video_tpg_1080p.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/video_tpg_12801024p.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/video_tpg_1280800.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/video_tpg_16801050p.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/enc_file/video_tpg_800600.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/hdmi_top.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/hdmi_tx.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/hdmi_tx_display.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/rtl/vga_disp.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/tb/tb.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_A/source_code/tb/tb_1.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/prj/al_ip/clk_wize.ipc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/prj/al_ip/clk_wize.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/prj/al_ip/clk_wize.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/prj/al_ip/tx_pll.ipc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/prj/al_ip/tx_pll.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/prj/al_ip/tx_pll_sim.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/prj/hdmi_tx_display.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/adc_sdc/hdmi.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/adc_sdc/hdmi_ph1.sdc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/DVITransmitter.enc.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/SerializerN_1_lvds.enc.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/SerializerN_1_lvds_dat.enc.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/TMDSEncoder.enc.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/video_tpg_1024768.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/video_tpg_1080p.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/video_tpg_12801024p.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/video_tpg_1280800.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/video_tpg_16801050p.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/enc_file/video_tpg_800600.enc.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/hdmi_top.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/hdmi_tx.vhd`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/hdmi_tx_display.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/rtl/vga_disp.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/tb/tb.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/31_hdmi_tx_display_B/source_code/tb/tb_1.v`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/8_key_sw/key_sw.adc`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/8_key_sw/key_sw.al`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO/8_key_sw/key_test.v`
+- 新增 `reference/05_开发工具与软件/A/2_Example/DEMO实验介绍/0_安路TD软件使用流程.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO实验介绍/1_呼吸灯实验.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO实验介绍/10_锁相环测试.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO实验介绍/11_消抖动电路设计.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO实验介绍/16_串口通信设计.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO实验介绍/18_sd卡读写实验.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO实验介绍/2_按键控制LED灯实验.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO实验介绍/31_HDMI显示彩条实验.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO实验介绍/36_基于FPGA的HDMI输入输出直通.pdf`
+- 新增 `reference/04_示例工程与实验/A/2_Example/DEMO实验介绍/8_按键及开关测试.pdf`
+- 新增 `reference/03_原理图/A/3_原理图/开发板原理图/1_POWER.pdf`
+- 新增 `reference/03_原理图/A/3_原理图/开发板原理图/2_FPGA.pdf`
+- 新增 `reference/03_原理图/A/3_原理图/开发板原理图/3_Power_and_Config.pdf`
+- 新增 `reference/03_原理图/A/3_原理图/开发板原理图/4_GPIO.pdf`
+- 新增 `reference/03_原理图/A/3_原理图/开发板原理图/5_DIG_VGA.pdf`
+- 新增 `reference/03_原理图/A/3_原理图/开发板原理图/6_EX_DEVICE.pdf`
+- 新增 `reference/03_原理图/A/3_原理图/开发板原理图/7_HDMI.pdf`
+- 新增 `reference/03_原理图/A/3_原理图/开发板原理图/8_Ethernet.pdf`
+- 新增 `reference/02_芯片与数据手册/A/4_芯片手册/SD Card/SDSDv17.pdf`
+- 新增 `reference/02_芯片与数据手册/A/4_芯片手册/W25X64/W25X64.docx`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/DNA模块使用指南.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/DSP用户指南.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/DUAL BOOT功能使用指南.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/EG4S20数据手册.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/EG4S内部ADC使用指南.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/FPGA_Libraries_Guide_for_HDL_Designs.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/IO用户指南.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/LVDS设计概述.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/MULTI BOOT功能使用指南.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/PLL用户指南.pdf`
+- 新增 `reference/02_芯片与数据手册/A/6_EG4S20数据手册/内部块RAM用户指南.pdf`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/APUG092_HDMI1.4b_Transmitter_V1.0.docx`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/1.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/1.png`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/3.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/3.png`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/convert_images_to_bmp.py`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/output_bmp/0.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/output_bmp/1.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/output_bmp/3.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/output_bmp/4.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/README.md`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/convert/sync_to_sd.py`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/TF卡图片/A_工程适配版.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/TF卡图片/logo_640x480_24bit_不翻转.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/TF卡图片/草莓_640x480_24bit_显示正常_工程适配版.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/TF卡图片/苹果_640x480_24bit_显示正常_工程适配版.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/doc/TF卡图片/西瓜_640x480_24bit_显示正常_工程适配版.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/td_project/al_ip/PLL.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/td_project/al_ip/PLL.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/td_project/al_ip/PLL.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/td_project/lab_ex5_i2s_v1.0.al`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/constraints_source/pin.adc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/constraints_source/timing.sdc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/hdmi_phy_warpper.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/hdmi1.4b_transmitter_core/hdmi_1_4b_transmitter_core_wrapper.enc.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/include/global_def.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/include/sdr_as_ram.enc.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/include/sdr_init_ref.enc.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/include/sdr_wrrd.enc.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_16_256.tcl`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_16_256.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_16_256.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_16_256_sim.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_16_32_256.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_16_32_256.tcl`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_16_32_256.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_32_16_256.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_32_16_256.tcl`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/afifo_32_16_256.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/sdram.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/sdram.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/sdram.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/sys_pll.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/sys_pll.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/sys_pll.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/video_pll.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/video_pll.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/IP/video_pll.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/key_remove_shakes.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/lane_lvds_10_1.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/ax_debounce.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/bmp_read.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/color_bar.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/frame_fifo_read.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/frame_fifo_write.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/frame_read_write.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/sd_card_bmp.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/sd_card_cmd.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/sd_card_sec_read_write.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/sd_card_top.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/sdram.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/seg_decoder.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/seg_scan.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/spi_master.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/video_define.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/video_delay.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/SD/video_timing_data.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/startup_pulse.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/top_tf_hdmi_audio.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/video_rgb_to_axis_640x480.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/hdl_source/video_source_test.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/ip_source/pll.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/ip_source/pll.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/ip_source/pll.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/代码说明.md`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/设计参考例程文档.docx`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/设计参考例程文档.md`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/1.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/1.png`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/3.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/3.png`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/convert_images_to_bmp.py`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/output_bmp/0.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/output_bmp/1.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/output_bmp/3.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/output_bmp/4.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/README.md`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/convert/sync_to_sd.py`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/TF卡图片/A_工程适配版.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/TF卡图片/logo_640x480_24bit_不翻转.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/TF卡图片/草莓_640x480_24bit_显示正常_工程适配版.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/TF卡图片/苹果_640x480_24bit_显示正常_工程适配版.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/doc/TF卡图片/西瓜_640x480_24bit_显示正常_工程适配版.bmp`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/al_ip/AUDIO_SAMPLE_ROM.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/al_ip/AUDIO_SAMPLE_ROM.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/al_ip/AUDIO_SAMPLE_ROM.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/al_ip/PLL.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/al_ip/PLL.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/al_ip/PLL.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/al_ip/PLL_HDMI_AUDIO.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/al_ip/PLL_HDMI_AUDIO.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/al_ip/PLL_HDMI_AUDIO.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/td_project/HDMI1.4b_Transmitter_v1.0.al`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/constraints_source/pin.adc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/constraints_source/timing.sdc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/audio_arc_calculate.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/hdmi_audio_tone_i2s_64fs.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/hdmi_audio_tone_pcm_scale.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/hdmi_phy_warpper.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/hdmi1.4b_transmitter_core/hdmi_1_4b_transmitter_core_wrapper.enc.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/I2S_receiver.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/include/global_def.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/include/sdr_as_ram.enc.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/include/sdr_init_ref.enc.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/include/sdr_wrrd.enc.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_16_256.tcl`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_16_256.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_16_256.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_16_256_sim.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_16_32_256.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_16_32_256.tcl`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_16_32_256.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_32_16_256.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_32_16_256.tcl`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/afifo_32_16_256.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/sdram.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/sdram.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/sdram.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/sys_pll.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/sys_pll.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/sys_pll.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/video_pll.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/video_pll.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/IP/video_pll.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/key_remove_shakes.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/lane_lvds_10_1.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/python/1.wav`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/python/audio_1khz_24bit_48deep.mif`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/python/audio_1khz_24bit_48deep.mif.dath`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/python/audio_sine_24bit_48deep_scale8.mif`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/python/audio_sine_24bit_48deep_scale8.mif.dath`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/python/song_48k.mif`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/python/song_48k.mif.dath`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/python/wav_to_mif.py`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/rom/i2s_rom_player_single_pll_fix64_rom_ip.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/ax_debounce.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/bmp_read.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/color_bar.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/frame_fifo_read.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/frame_fifo_write.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/frame_read_write.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/sd_card_bmp.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/sd_card_cmd.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/sd_card_sec_read_write.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/sd_card_top.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/sdram.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/seg_decoder.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/seg_scan.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/spi_master.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/video_define.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/video_delay.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/SD/video_timing_data.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/startup_pulse.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/test/design_top_i2s_test_pll.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/test/i2s_test_tone_gen_pll.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/top_tf_hdmi_audio.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/video_rgb_to_axis_640x480.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/hdl_source/video_source_test.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/ip_source/pll.ipc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/ip_source/pll.v`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/ip_source/pll.vhd`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/代码说明.md`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/设计参考例程文档.md`
+- 新增 `reference/00_赛题与规则/A/7_lab_ex_2026_nosoft/全国大学生嵌入式芯片与系统设计竞赛'2026选题指南_康芯.docx`
+- 新增 `reference/06_学习资料/A/8_FPGA学习资料/FAE培训_硬件接口相关(1).pdf`
+- 新增 `reference/06_学习资料/A/8_FPGA学习资料/FPGA 设计与开发的工程设计流程.pptx`
+- 新增 `reference/06_学习资料/A/8_FPGA学习资料/FPGA入门.ppt`
+- 新增 `reference/06_学习资料/A/8_FPGA学习资料/Verilog-HDL的基本语法_修订版.pdf`
+- 新增 `reference/05_开发工具与软件/A/8_FPGA学习资料/Win10、Win11解决驱动签名问题.pdf`
+- 新增 `reference/05_开发工具与软件/A/8_FPGA学习资料/安路软件使用完整流程.pdf`
+- 新增 `reference/05_开发工具与软件/A/8_FPGA学习资料/仿真工具ModelSim软件的安装教程.pdf`
+- 新增 `reference/01_开发板与板卡手册/A/9_康芯开发板使用手册及实验平台/HX4S20开发板手册-HDL版2410.pdf`
+- 新增 `reference/01_开发板与板卡手册/A/9_康芯开发板使用手册及实验平台/安路教学实验平台2509.pdf`
+- 新增 `reference/00_赛题与规则/A/资料指引.docx`
+- 新增 `reference/01_开发板与板卡手册/B/EG4S20BG256核心板 - 2023.pdf`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/RTL/audio_receive.v`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/RTL/audio_send.v`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/RTL/audio_speak.v`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/RTL/es8388_config.v`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/RTL/es8388_ctrl.v`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/RTL/i2c_dri.v`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/RTL/i2c_reg_cfg.v`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/RTL/pll_clk.v`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/TD/al_ip/clk_wiz_0.ipc`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/TD/al_ip/clk_wiz_0.v`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/TD/al_ip/clk_wiz_0.vhd`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/TD/ES8388.adc`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/es8388_EG4S20/es8388/TD/ES8388.al`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/ES8388声卡原理图.pdf`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/ES8388数据手册.pdf`
+- 新增 `reference/02_芯片与数据手册/B/ES8388 Module/硬件连接说明.docx`
+- 新增 `reference/01_开发板与板卡手册/B/大拇指安路EG4S20 - 板卡和开发工具入门.pdf`
+- 新增 `reference/06_学习资料/B/实验系列二：走近FPGA/【走近FPGA】安路FPGA版本.pdf`
+- 新增 `reference/06_学习资料/B/实验系列二：走近FPGA/必读.jpg`
+- 新增 `reference/06_学习资料/B/实验系列一：数字电路/基于FPGA的数字实验指导书（ANLogic版本）.pdf`
+- 新增 `reference/00_赛题与规则/全国大学生嵌入式芯片与系统设计竞赛2026FPGA创新设计赛道选题指南（安路赛道）.pdf`（移动后）
+- 删除 `reference/全国大学生嵌入式芯片与系统设计竞赛2026FPGA创新设计赛道选题指南（安路赛道）.pdf`（移动前；文件内容保留）
+- 新增 `reference/00_赛题与规则/赛题解析一 .pptx`（移动后）
+- 删除 `reference/赛题解析一 .pptx`（移动前；文件内容保留）
+- 新增 `reference/INDEX.md`
+- 新增 `reference/MANIFEST.csv`
+- 新增 `reference/T1_CHANGES.md`
+- 新增 `temp/archive_t1.ps1`（归档执行脚本，重跑遇到已有目标会停止）
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/constraints_source/.edid_debug_bak.cwc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex4_tf/src/user_source/constraints_source/edid_debug.cwc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/constraints_source/.edid_debug_bak.cwc`
+- 新增 `reference/04_示例工程与实验/A/7_lab_ex_2026_nosoft/lab_ex5_i2s/src/user_source/constraints_source/edid_debug.cwc`
+
+## 验证结果
+- 350份复制文件、17份去重引用、2份移动文件的SHA256复核全部一致。
+- 共4677条取舍记录覆盖4675个外部源文件和2个原有文件。
+- 所有保留.al文件的相对路径依赖均存在；不代表已编译或上板测试。
+- 外部源文件大小和修改时间检查未变化；未运行来源脚本。
+- codes仍为空，AGENT.md及.codex未修改。

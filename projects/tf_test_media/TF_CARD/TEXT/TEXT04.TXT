@@ -1,0 +1,1 @@
+0123456789 ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz ! ? , . : ; + - = / ( ) [ ] 48kHz 16bit 640x480

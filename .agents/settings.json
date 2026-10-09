@@ -1,0 +1,27 @@
+{
+  "format": "fpga-project-policy-v1",
+  "codex_native_config": false,
+  "purpose": "项目策略说明；不是Codex权限解析入口。config.toml为配置参考，rules/fpga-exec.rules需显式加载/校验。",
+  "toolchain": {
+    "td_root_default": "E:/Anlogic/TD6.2.1",
+    "target_device": "EG4S20BG256",
+    "command_console": "bin/td_commands_prompt.exe",
+    "script_entry": "source <reviewed-script.tcl>"
+  },
+  "allow": [
+    "读取工程及参考文档",
+    "在temp内编辑、仿真、综合、布局布线和生成bitstream，执行前审阅脚本"
+  ],
+  "require_confirmation": [
+    "temp到codes的具体同步",
+    "板卡下载",
+    "Flash烧写",
+    "TF卡写入或清理"
+  ],
+  "deny": [
+    "修改、删除或移动外部资料源",
+    "未经批准写入codes",
+    "未经确认进行上述硬件或介质写入"
+  ],
+  "enforcement_note": "路径和硬件边界是代理工作流约束；命令前缀规则不等同于文件系统隔离。当前会话受宿主托管策略控制。"
+}

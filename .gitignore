@@ -1,0 +1,27 @@
+# Development copies and reproducible build outputs
+/temp/
+**/build/
+**/reports/
+**/*_Runs/
+**/project/log/
+**/.lock.f
+**/scripts/sources.tcl
+**/__pycache__/
+*.py[cod]
+
+# Local tool/session files; committed validation logs remain available
+/td_*.log
+/td_*.logw
+/xvlog.log
+/xvlog.pb
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+
+# Machine-local secrets
+.env
+.env.local
+*.pem
+*.key

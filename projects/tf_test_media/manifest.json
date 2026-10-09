@@ -1,0 +1,188 @@
+{
+  "files": [
+    {
+      "file": "MUSIC/MUSIC01.WAV",
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "seconds": 20,
+      "purpose": "1kHz正弦，单声道；基础采样/频谱定位",
+      "sha256": "50c6e6ee8978a7bd0d0de0ff9a5b84e2b7a7288d4e4d843e0b4cf0a1ed559298"
+    },
+    {
+      "file": "MUSIC/MUSIC02.WAV",
+      "channels": 2,
+      "rate": 48000,
+      "bits": 16,
+      "seconds": 20,
+      "purpose": "左440Hz、右880Hz；立体声与单声道混合",
+      "sha256": "dd63e9ea021bb61e073f311e34a28b2147a09e1b8d9c75a84aae65d39c4196e1"
+    },
+    {
+      "file": "MUSIC/MUSIC03.WAV",
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "seconds": 24,
+      "purpose": "循环音阶；峰值随音符改变",
+      "sha256": "34566749bc22da3b88fc6e4ce3076cd67165c2514d3afdca9b9148b6b992a8c8"
+    },
+    {
+      "file": "MUSIC/MUSIC04.WAV",
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "seconds": 24,
+      "purpose": "80Hz到12kHz对数扫频；检查频谱移动",
+      "sha256": "da9bd5b8e2ffa3c790358b314df367dab83d92aae61ee85d1dd08ad221663016"
+    },
+    {
+      "file": "MUSIC/MUSIC05.WAV",
+      "channels": 2,
+      "rate": 48000,
+      "bits": 16,
+      "seconds": 20,
+      "purpose": "250Hz、1kHz、4kHz、8kHz四音叠加；多峰",
+      "sha256": "bf64cf7fba51bc8d2771d2a6309ee3b3e6213e1b53dfb8e576dec5706f8512ab"
+    },
+    {
+      "file": "MUSIC/MUSIC06.WAV",
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "seconds": 20,
+      "purpose": "1kHz分五档幅度，每档4秒；幅度/音量响应",
+      "sha256": "c8c41291eacacbc8bd6bbe6f8bc91eaf7c992bfe41ba101e481229b478f16954"
+    },
+    {
+      "file": "MUSIC/MUSIC07.WAV",
+      "channels": 2,
+      "rate": 48000,
+      "bits": 16,
+      "seconds": 60,
+      "purpose": "原创合成旋律与节拍；轮播连续音乐演示",
+      "sha256": "64552a16b5477eb1065fd4dd47c9412901062cb70352ed6028ffce297092eee1"
+    },
+    {
+      "file": "MUSIC/MUSIC08.WAV",
+      "channels": 2,
+      "rate": 48000,
+      "bits": 16,
+      "seconds": 10,
+      "purpose": "全零静音；静音/频谱回落/无噪声检查",
+      "sha256": "87d8420ddaf7d56d3f5068c6a74362451fc2859197445490d15e7b3d456fa22e"
+    },
+    {
+      "file": "TEXT/TEXT01.TXT",
+      "encoding": "UTF-8 without BOM",
+      "characters": 59,
+      "bytes": 59,
+      "sha256": "6cbc410fff9d143cfde7f0ede0b6d495d56a2ad99d28694a85b05ace9bc21186"
+    },
+    {
+      "file": "TEXT/TEXT02.TXT",
+      "encoding": "UTF-8 without BOM",
+      "characters": 34,
+      "bytes": 102,
+      "sha256": "d7de8f14af226cd81175ac8b242ccfb5924f36d20b3c3092dbad1ceeac27a773"
+    },
+    {
+      "file": "TEXT/TEXT03.TXT",
+      "encoding": "UTF-8 without BOM",
+      "characters": 98,
+      "bytes": 294,
+      "sha256": "29661b1a0d4db0407d019a73f9f8a02267d84dc699f8423bb7d9b9feea6b37a7"
+    },
+    {
+      "file": "TEXT/TEXT04.TXT",
+      "encoding": "UTF-8 without BOM",
+      "characters": 112,
+      "bytes": 112,
+      "sha256": "2f98492022e201839ffb61f2159a71f1f4caebf37e99d40d01a799a05a1b8540"
+    },
+    {
+      "file": "TEXT/TEXT05.TXT",
+      "encoding": "UTF-8 without BOM",
+      "characters": 65,
+      "bytes": 113,
+      "sha256": "e4b39ff3d720e7bfb732995fa43e8f602299d9e115eed3abcf23ee8b38e1c57f"
+    },
+    {
+      "file": "TEXT/TEXT06.TXT",
+      "encoding": "UTF-8 without BOM",
+      "characters": 45,
+      "bytes": 131,
+      "sha256": "b59931d5a3633016a178474bb99491d70041b7dfa65107bdb7b16e6d7b61c20a"
+    },
+    {
+      "file": "TEXT/TEXT07.TXT",
+      "encoding": "UTF-8 without BOM",
+      "characters": 38,
+      "bytes": 111,
+      "sha256": "ac79a9fff9d888498f80fd4212b2dfc8c475107a39a27ee93e10c78f6a5f8e85"
+    },
+    {
+      "file": "TEXT/TEXT08.TXT",
+      "encoding": "UTF-8 without BOM",
+      "characters": 256,
+      "bytes": 434,
+      "sha256": "6208399da473831459f5c37b374f5a31a69f3f41e6c588e85b92198edf7989a2"
+    }
+  ],
+  "hanzi_count": 128,
+  "verification": [
+    {
+      "file": "MUSIC01.WAV",
+      "frames": 960000,
+      "peak_abs": 16384,
+      "estimated_hz_by_one_second_crossings": [
+        1000
+      ]
+    },
+    {
+      "file": "MUSIC02.WAV",
+      "frames": 960000,
+      "peak_abs": 14745,
+      "estimated_hz_by_one_second_crossings": [
+        440,
+        880
+      ]
+    },
+    {
+      "file": "MUSIC03.WAV",
+      "frames": 1152000,
+      "peak_abs": 16384,
+      "estimated_hz_by_one_second_crossings": []
+    },
+    {
+      "file": "MUSIC04.WAV",
+      "frames": 1152000,
+      "peak_abs": 16383,
+      "estimated_hz_by_one_second_crossings": []
+    },
+    {
+      "file": "MUSIC05.WAV",
+      "frames": 960000,
+      "peak_abs": 16491,
+      "estimated_hz_by_one_second_crossings": []
+    },
+    {
+      "file": "MUSIC06.WAV",
+      "frames": 960000,
+      "peak_abs": 21299,
+      "estimated_hz_by_one_second_crossings": []
+    },
+    {
+      "file": "MUSIC07.WAV",
+      "frames": 2880000,
+      "peak_abs": 14249,
+      "estimated_hz_by_one_second_crossings": []
+    },
+    {
+      "file": "MUSIC08.WAV",
+      "frames": 480000,
+      "peak_abs": 0,
+      "estimated_hz_by_one_second_crossings": []
+    }
+  ]
+}

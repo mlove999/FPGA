@@ -1,0 +1,3 @@
+# Preserve original bytes, including vendor HDL and reference archive hashes.
+# Avoid automatic LF/CRLF conversion across developer machines.
+* -text
