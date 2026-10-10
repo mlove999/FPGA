@@ -1,5 +1,6 @@
 # Source/dependency migration smoke check; run from staged temp workspace.
 set root [file normalize [file join [file dirname [info script]] ..]]
+if {[file tail [file dirname $root]] ne "temp"} {error "Stage into temp before source checking"}
 file mkdir [file join $root build source_check]
 cd [file join $root build source_check]
 import_device eagle_s20.db -package EG4S20BG256

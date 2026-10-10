@@ -42,6 +42,7 @@ module frame_read_write
 	input[ADDR_BITS - 1:0]           read_addr_3,                // data read module read request base address 1, used when read_addr_index = 3
 	input[1:0]                       read_addr_index,            // select valid base address from read_addr_0 read_addr_1 read_addr_2 read_addr_3
 	input[ADDR_BITS - 1:0]           read_len,                   // data read module read request data length
+	input [7:0] phase,input target_buffer,output reg read_underflow,output read_data_valid,
 	input                            read_en,                    // data read module read request for one data, read_data valid next clock
 	output[READ_DATA_BITS  - 1:0]    read_data,                  // read data
 	/*
@@ -73,8 +74,8 @@ module frame_read_write
     output write_ready
 
 );
-wire[BURST_BITS - 1:0]                           wrusedw;                    // write used words
-wire[BURST_BITS - 1:0]                           rdusedw;                    // read used words
+wire[11:0]                                     wrusedw;                    // rendered-pixel FIFO occupancy
+wire[8:0]                                      rdusedw;                    // write FIFO read-domain count
 
 wire 								 App_rd_busy;
 wire								 App_wr_busy;
@@ -83,8 +84,12 @@ wire                                 read_fifo_aclr;             // fifo Asynchr
 wire                                 write_fifo_aclr;            // fifo Asynchronous clear
 
 wire write_full;
-wire [9:0] write_used;
+wire [8:0] write_used;
 assign write_ready = !write_full && write_used < 10'd508;
+wire read_empty;wire render_valid;wire [31:0] render_data;
+always @(posedge read_clk or posedge rst)
+    if(rst)read_underflow<=0;
+    else if(read_en && read_empty)read_underflow<=1;
 wire O_wr_busy;
 wire O_rd_busy;
 
@@ -141,34 +146,35 @@ frame_fifo_write_m0
 	.write_addr_index           (write_addr_index         ),    
 	.write_len                  (write_len                ),
 	.fifo_aclr                  (write_fifo_aclr          ),
-	.rdusedw                 	(rdusedw                  )
+	.rdusedw                 	({1'b0,rdusedw})
 );
 
 //instantiate an asynchronous FIFO 
-rfifo_32_32_512 read_buf
+rfifo_32_32_512 #(.ADDR_WIDTH_W(12),.ADDR_WIDTH_R(12),.AL_FULL_NUM(4093)) read_buf
 	(
 	.clkr                     	(read_clk                   ),          // Read side clock
 	.clkw                     	(mem_clk                    ),          // Write side clock
 	.rst                      	(read_fifo_aclr             ),          // Asynchronous clear
-	.we                     	(Sdr_rd_en       			),          // Write Request
+	.we                     	(render_valid              ),          // Write Request
 	.re                     	(read_en                    ),          // Read Request
-	.di                      	(Sdr_rd_dout                ),          // Input Data
-	.empty_flag					(                           ),          // Read side Empty flag
+	.di                      	(render_data                ),          // Input Data
+	.empty_flag(read_empty),          // Read side Empty flag
+	.valid(read_data_valid),
 	.full_flag					(                           ),          // Write side Full flag
 	.wrusedw                	(wrusedw         	  	  		 ),          // Read Used Words
 	.rdusedw                	(                  			 ),          // Write Used Words
 	.dout						(read_data                  )
 );
 
-frame_fifo_read
+m0_cube_reader
 #
 (
 	.MEM_DATA_BITS              (MEM_DATA_BITS            ),
 	.ADDR_BITS                  (ADDR_BITS                ),
 	.BURST_BITS                 (BURST_BITS               ),
-	.BURST_SIZE                 (BURST_SIZE               )
+	.BURST_SIZE                 (128                      )
 )
-frame_fifo_read_m0
+cube_reader
 (
 	.rst                        (rst                      ),
 	.mem_clk                    (mem_clk                  ),
@@ -181,6 +187,8 @@ frame_fifo_read_m0
 	
     .App_rd_en					(App_rd_en),
     .App_rd_addr				(App_rd_addr),
+	.phase(phase),.target_buffer(target_buffer),
+    .Sdr_rd_dout(Sdr_rd_dout),.render_valid(render_valid),.render_data(render_data),
 	.read_req                   (read_req                 ),
 	.read_req_ack               (read_req_ack             ),
 	.read_finish                (read_finish              ),
@@ -191,7 +199,9 @@ frame_fifo_read_m0
 	.read_addr_index            (read_addr_index          ),    
 	.read_len                   (read_len                 ),
 	.fifo_aclr                  (read_fifo_aclr           ),
-	.wrusedw                	(wrusedw                  )
+	.wrusedw                	({1'b0,wrusedw}           )
 );
 
 endmodule
+
+

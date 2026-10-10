@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "duration_frames": 60,
+    "duration_seconds": 1.008,
+    "max_seam_step_px": 18,
+    "mean_seam_step_px": 10.666666666666666,
+    "max_angle_step_degrees": 2.2491666666666745,
+    "max_gain_step_q8": 11
+  },
+  "candidate": {
+    "duration_frames": 60,
+    "duration_seconds": 1.008,
+    "max_seam_step_px": 13,
+    "mean_seam_step_px": 10.666666666666666,
+    "max_angle_step_degrees": 1.9313884757112252,
+    "max_gain_step_q8": 13
+  },
+  "board_result": "not tested",
+  "interpretation": "Lower peak motion; no measured LCD response or verified physical ghost reduction"
+}

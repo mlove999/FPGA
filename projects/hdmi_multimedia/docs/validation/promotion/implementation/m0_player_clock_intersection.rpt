@@ -1,0 +1,71 @@
+Copyright (c) 2012-2025 Anlogic Inc.
+====================================
+Auto created by Tang Dynasty v6.2.168116
+Date: Fri Oct  9 21:20:07 2026
+------------------------------------
+
+Clock Intersection Report
+-------------------------
+
+1. Clock Intersection Matrix
+----------------------------
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|                 |clk              |sys_pll_m0/pll_inst.clkc[0]|sys_pll_m0/pll_inst.clkc[1]|sys_pll_m0/pll_inst.clkc[2]|video_pll_m0/pll_inst.clkc[0]|video_pll_m0/pll_inst.clkc[1]|
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|clk              |TIMED_SAFE       |NOPATH           |NOPATH           |NOPATH           |NOPATH           |NOPATH           |
+-------------------------------------------------------------------------------------------------------------------------------
+|sys_pll_m0/pll_inst.clkc[0]|TIMED_SAFE       |TIMED_SAFE       |TIMED_SAFE       |NOPATH           |TIMED_SAFE       |NOPATH           |
+-----------------------------------------------------------------------------------------------------------------------------------------
+|sys_pll_m0/pll_inst.clkc[1]|NOPATH           |TIMED_SAFE       |TIMED_SAFE       |TIMED_SAFE       |TIMED_SAFE       |NOPATH           |
+-----------------------------------------------------------------------------------------------------------------------------------------
+|sys_pll_m0/pll_inst.clkc[2]|NOPATH           |NOPATH           |TIMED_SAFE       |NOPATH           |NOPATH           |NOPATH           |
+-----------------------------------------------------------------------------------------------------------------------------------------
+|video_pll_m0/pll_inst.clkc[0]|TIMED_SAFE       |TIMED_SAFE       |TIMED_SAFE       |NOPATH           |TIMED_SAFE       |TIMED_SAFE       |
+-------------------------------------------------------------------------------------------------------------------------------------------
+|video_pll_m0/pll_inst.clkc[1]|NOPATH           |NOPATH           |NOPATH           |NOPATH           |TIMED_SAFE       |TIMED_SAFE       |
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+
+2. Clock Intersection Table
+---------------------------
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|Source Clock                 |Dest. Clock                  |Edges(SWNS) |  SWNS(ns)|  STNS(ns)|  Failing Endpoints(STNS)| Total Endpoints(STNS)| Total Paths|Timing Req(SWNS)(ns)|Edges(HWNS) |  HWNS(ns)|  HTNS(ns)|  Failing Endpoints(HTNS)| Total Endpoints(HTNS)| Total Paths|Timing Req(HWNS)(ns)|Pair Class |Constr Type|
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|clk                          |clk                          |RISE_RISE   |    18.327|     0.000|                        0|                     8|           8|           20.000000|RISE_RISE   |     0.364|     0.000|                        0|                     8|           8|            0.000000|CLEAN      |TIMED_SAFE |
+
+|sys_pll_m0/pll_inst.clkc[0]  |clk                          |RISE_RISE   |    17.050|     0.000|                        0|                     6|           6|           20.000000|RISE_RISE   |     0.091|     0.000|                        0|                     6|           6|            0.000000|CLEAN      |TIMED_SAFE |
+
+|sys_pll_m0/pll_inst.clkc[0]  |sys_pll_m0/pll_inst.clkc[0]  |RISE_RISE   |    10.065|     0.000|                        0|                  3498|      876076|           40.000000|RISE_RISE   |     0.003|     0.000|                        0|                  3498|      876076|            0.000000|CLEAN      |TIMED_SAFE |
+
+|sys_pll_m0/pll_inst.clkc[0]  |sys_pll_m0/pll_inst.clkc[1]  |RISE_RISE   |     3.872|     0.000|                        0|                    11|          11|            5.000000|RISE_RISE   |     0.244|     0.000|                        0|                    11|          11|            0.000000|CLEAN      |TIMED_SAFE |
+
+|sys_pll_m0/pll_inst.clkc[0]  |video_pll_m0/pll_inst.clkc[0]|RISE_RISE   |    38.671|     0.000|                        0|                     2|           2|           40.000000|RISE_RISE   |     0.543|     0.000|                        0|                     2|           2|            0.000000|CLEAN      |TIMED_SAFE |
+
+|sys_pll_m0/pll_inst.clkc[1]  |sys_pll_m0/pll_inst.clkc[0]  |RISE_RISE   |     3.556|     0.000|                        0|                    12|          12|            5.000000|RISE_RISE   |     0.244|     0.000|                        0|                    12|          12|            0.000000|CLEAN      |TIMED_SAFE |
+
+|sys_pll_m0/pll_inst.clkc[1]  |sys_pll_m0/pll_inst.clkc[1]  |RISE_RISE   |    10.871|     0.000|                        0|                  1777|        4247|           25.000000|RISE_RISE   |     0.019|     0.000|                        0|                  1777|        4247|            0.000000|CLEAN      |TIMED_SAFE |
+
+|sys_pll_m0/pll_inst.clkc[1]  |sys_pll_m0/pll_inst.clkc[2]  |RISE_RISE   |     5.129|     0.000|                        0|                    48|          48|           12.500000|RISE_RISE   |    12.640|     0.000|                        0|                    48|          48|          -12.500000|CLEAN      |TIMED_SAFE |
+
+|sys_pll_m0/pll_inst.clkc[1]  |video_pll_m0/pll_inst.clkc[0]|RISE_RISE   |     3.613|     0.000|                        0|                    15|          15|            5.000000|RISE_RISE   |     0.240|     0.000|                        0|                    15|          15|            0.000000|CLEAN      |TIMED_SAFE |
+
+|sys_pll_m0/pll_inst.clkc[2]  |sys_pll_m0/pll_inst.clkc[1]  |RISE_RISE   |     1.935|     0.000|                        0|                    32|          32|           12.500000|RISE_RISE   |    16.930|     0.000|                        0|                    32|          32|          -12.500000|CLEAN      |TIMED_SAFE |
+
+|video_pll_m0/pll_inst.clkc[0]|clk                          |RISE_RISE   |    17.082|     0.000|                        0|                     6|           3|           20.000000|RISE_RISE   |     0.274|     0.000|                        0|                     6|           3|            0.000000|CLEAN      |TIMED_SAFE |
+
+|video_pll_m0/pll_inst.clkc[0]|sys_pll_m0/pll_inst.clkc[0]  |RISE_RISE   |    38.551|     0.000|                        0|                     1|           1|           40.000000|RISE_RISE   |     0.661|     0.000|                        0|                     1|           1|            0.000000|CLEAN      |TIMED_SAFE |
+
+|video_pll_m0/pll_inst.clkc[0]|sys_pll_m0/pll_inst.clkc[1]  |RISE_RISE   |     3.641|     0.000|                        0|                    21|          21|            5.000000|RISE_RISE   |     0.244|     0.000|                        0|                    21|          21|            0.000000|CLEAN      |TIMED_SAFE |
+
+|video_pll_m0/pll_inst.clkc[0]|video_pll_m0/pll_inst.clkc[0]|RISE_RISE   |    29.596|     0.000|                        0|                  2489|        7561|           40.000000|RISE_RISE   |     0.003|     0.000|                        0|                  2489|        7561|            0.000000|CLEAN      |TIMED_SAFE |
+
+|video_pll_m0/pll_inst.clkc[0]|video_pll_m0/pll_inst.clkc[1]|RISE_RISE   |     6.386|     0.000|                        0|                    31|          31|            8.000000|RISE_RISE   |     0.285|     0.000|                        0|                    31|          31|            0.000000|CLEAN      |TIMED_SAFE |
+
+|video_pll_m0/pll_inst.clkc[1]|video_pll_m0/pll_inst.clkc[0]|RISE_RISE   |     6.524|     0.000|                        0|                     1|           1|            8.000000|RISE_RISE   |     0.373|     0.000|                        0|                     1|           1|            0.000000|CLEAN      |TIMED_SAFE |
+
+|video_pll_m0/pll_inst.clkc[1]|video_pll_m0/pll_inst.clkc[1]|RISE_RISE   |     6.026|     0.000|                        0|                    72|         103|            8.000000|RISE_RISE   |     0.175|     0.000|                        0|                    72|         103|            0.000000|CLEAN      |TIMED_SAFE |
+
+

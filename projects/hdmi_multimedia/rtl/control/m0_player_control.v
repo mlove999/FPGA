@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-module m0_player_control #(parameter CLOCK_HZ=100000000,parameter AUTO_SECONDS=5)(
+module m0_player_control #(parameter CLOCK_HZ=100000000,parameter AUTO_SECONDS=5,parameter AUTO_DEFAULT=0)(
     input clk,input rst,input key_next,input key_auto,
     input sd_ready,input reader_ready,input scan_done,input [2:0] count,
     input source_done,input [3:0] reader_error,input write_finish_toggle,
@@ -25,11 +25,11 @@ module m0_player_control #(parameter CLOCK_HZ=100000000,parameter AUTO_SECONDS=5
         if(rst)begin
             scan_start<=0;load_start<=0;load_index<=0;commit_toggle<=0;commit_buf<=0;
             finish_sync<=0;ack_sync<=0;source_seen<=0;finish_seen<=0;scanned<=0;pending<=0;
-            state<=0;shown<=0;write_buf<=0;timer<=0;watchdog<=0;auto_enabled<=0;status<=0;
+            state<=0;shown<=0;write_buf<=0;timer<=0;watchdog<=0;auto_enabled<=AUTO_DEFAULT;status<=0;
         end else begin
             finish_sync<={finish_sync[1:0],write_finish_toggle};
             ack_sync<={ack_sync[1:0],commit_ack};scan_start<=0;load_start<=0;
-            if(next_press)pending<=1;
+            if(next_press && state==4 && count>1)pending<=1;
             if(auto_press)begin auto_enabled<=~auto_enabled;timer<=0;end
             if(state==4 && auto_enabled && count>1)begin
                 if(timer>=CLOCK_HZ*AUTO_SECONDS-1)begin pending<=1;timer<=0;end

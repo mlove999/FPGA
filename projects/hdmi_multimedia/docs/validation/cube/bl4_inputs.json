@@ -1,0 +1,8 @@
+{
+  "rtl/framebuffer/m0_cube_reader.v": "d4cd19d9abfbf1c01d3df200389193bd2fd65c6a39e273616690ebad7ad66e6e",
+  "rtl/control/m0_cube_geometry.v": "c4dd5a2910ec30eae1aa7e3fc07bfdeda835ebf9e7fb6046d4d62dbf3d8443f0",
+  "rtl/video/video_delay.v": "2488f1b83f01481f5e0e6a5a0d1f78b1431139de41b77bdbc058703e3934c161",
+  "ip/read_fifo/afifo_32_16_256.v": "87712706bc79b13326701ac3deb721140fe1406b8b86c827d750af3f3d139d61",
+  "tb/tb_cube_bl4.sv": "efcb5485acd6eec45c87942a159e3bfc59725941490bc37927a95fb4dec1b50a",
+  "scripts/run_bl4.ps1": "67df73b1bb9f3c783cf53b811c20cfe979626f628189e540e9c842ea92912f5e"
+}

@@ -1,70 +1,41 @@
-# m0_player使用说明
+# 立方体发布版使用说明
 
-正式目录只保留完整播放器工程。用户已报告上板测试全部成功；发布bit保持原样，后续新构建不会覆盖它。
+适用大拇指EG4S20核心板＋M0底板，EG4S20BG256，50MHz。用户确认本次候选效果后已同步正式工程；本次Agent未执行下载。旧版操作另见USAGE_V1.0.md。
 
-适用大拇指EG4S20核心板＋M0底板，硬件资料见[当前板卡资料导航](../../../reference/README.md)。
+## 镜像与工程
 
-## 打开工程
+当前镜像：`E:/Desktop/FPGA/projects/hdmi_multimedia/release/cube/player/m0_player.bit`。
 
-启动TD6.2.1，File → Open Project，打开：
+SHA256：`9d0ad036ec2ec748500a7cd311bb2c2376f0f9bf00acf287f2d187470235ee42`。它与用户确认的候选逐字节相同；无需为了使用再次编译。release/fixed中的bit是保留的V1.0。
 
-```text
-E:\Desktop\FPGA\projects\hdmi_multimedia\project\m0_player.al
-```
+用户自行通过核心板USB-JTAG临时下载SRAM；请核对目标板和上述镜像，下载后SW0复位。SRAM掉电丢失，Flash尚未固化。
 
-器件EG4S20BG256，顶层top。顶层源码为rtl/top/m0_top.v；引脚和时钟约束在constraints。
+正式TD入口为 `projects/hdmi_multimedia/project/m0_player.al`，顶层top、源码rtl/top/m0_top.v。重新编译须先运行scripts/prepare_workspace.py，再打开 `temp/m0_player_release_work/project/m0_player.al`。不要打开旧fixed_work或m0_card_switch工程，也不要将top_diag设置为播放器顶层。脚本编译见README。
 
-正式GUI工程用于查看；需重新编译时先用scripts/prepare_workspace.py准备temp/m0_player_fixed_work副本，再打开副本project/m0_player.al执行Run All。直接下载发布bit不需要重新编译。
+本次已验证的重编译入口为正式scripts/run_build.ps1，完成同一.al的综合与布局布线。TD命令行手工launch_runs有启动器生成异常，不用它替代该脚本；实际GUI Run All本轮未复跑，详见VALIDATION.md。
 
-## 下载文件
+## TF与照片
 
-只使用这份发布镜像：
+FAT32，支持首个MBR FAT32分区或无分区FAT32。根目录PHOTO文件夹优先；缺少PHOTO时兼容根目录BMP；PHOTO存在但为空时不会回退根目录。用户已准备好的PHOTO文件可直接使用，不需要改写TF。
 
-```text
-E:\Desktop\FPGA\projects\hdmi_multimedia\release\fixed\player\m0_player.bit
-```
+当前最多4张、目录项顺序；尚不按文件名排序。BMP必须640×480、24-bit、正高度、BI_RGB非压缩。换卡或改素材后复位重新扫描；不支持exFAT/GPT、任意子目录递归或JPEG/PNG。
 
-连接核心板USB-JTAG口和电脑，底板HDMI连接显示器。TD双击Download，识别下载器和FPGA，选择临时SRAM配置模式，添加上述bit，核对路径，点击Run。此次不选择Program Flash。
+## 操作与效果
 
-SW0向下复位，向上运行；下载后向下约0.5秒再向上。掉电后SRAM配置丢失，需要重新下载，Flash固化尚未进行。
+- KEY0下一张；加载/动画忙时忽略新请求，不排队。
+- KEY1开关自动轮播，默认开启；每次转场完成后停留5秒再加载下一张。
+- SW0重新初始化、扫描卡并加载首图，清除错误锁存。
+- 首图直接显示；后续A正面和B右侧相邻面整体向左旋转90°。A淡出、B淡入，默认1.008秒；中点各87.5%亮度，结束B原色正面。
+- 测试音为1kHz、48kHz采样，HDMI和M0模拟PWM支路；当前没有TF WAV音乐、音量菜单、字幕或FFT。
 
-## TF与图片
+SDRAM仍为双帧、4096像素FIFO；源读取按四字对齐/补齐。动画采用屏幕棱边运动曲线，棱边最大13像素/帧，避免旧中段18像素/帧的运动峰值。照片保留完整分辨率，梯形外填黑为预期效果。
 
-Windows右键TF盘→属性，确认FAT32。本版支持首个MBR FAT32分区或无分区FAT32，不支持exFAT、GPT、子目录。
+## 异常核查
 
-将assets/test_bmps中的TEST01.BMP～TEST04.BMP复制到TF根目录，安全弹出后插入M0底板卡槽，复位重新读卡。最多读取4张BMP，按目录项顺序播放，不保证按文件名排序。
+无图先核对cube镜像、SW0、HDMI输入源、FAT32和PHOTO内BMP格式。切换需先完整加载目标图，TF加载时间不包含在动画1秒内；静止等待加载是当前行为。
 
-自己的图片必须640×480、24-bit RGB、BI_RGB非压缩、正高度；不能只更改JPG/PNG后缀。
+LED高四位：bit7视频锁定、bit6图像有效、bit5轮播、bit4SD就绪；低四位为状态/错误。0xC是锁存读欠流，D2～D7全亮且D0/D1灭即0xFC。SW0可清除，正常切换验收不应出现0xC。其他错误沿用基础版编码，需结合屏幕现象。
 
-## 使用功能
+GUI无法运行时先执行check_layout.py，核对引用路径、top和模块排除状态；重新prepare后只打开新副本。不要重新生成厂家IP或把旧.db/.prj/.Runs复制过来。
 
-- 启动加载第一张有效图片，显示后输出1kHz测试音。
-- 核心板矩阵KEY0：下一张，最后一张后回第一张。
-- 核心板矩阵KEY1：开启/关闭自动轮播，默认关闭。
-- 自动轮播为显示完成后等待5秒，再加载下一张；加载时间另计。
-- SW0：重新初始化、扫描卡并加载首图。换卡后需要复位。
-
-你的显示器不支持HDMI音频，底板3.5mm音频输出连接有源音箱AUX输入并为音箱供电；也可使用底板功放扬声器接头的适配扬声器。HDMI和模拟测试音同时输出，无需切换镜像。当前没有TF音乐播放、音量键、OSD或频谱功能。
-
-## 重新构建和仿真
-
-```powershell
-& 'E:/Desktop/FPGA/projects/hdmi_multimedia/scripts/run_build.ps1'
-& 'E:/Desktop/FPGA/projects/hdmi_multimedia/scripts/run_sim.ps1'
-```
-
-脚本在temp/m0_player_fixed_work准备副本。新bit在该目录build/player，日志在reports；release/fixed/player中的已测试bit不会被覆盖。工具路径和验证范围见工程README。
-
-## 排查
-
-下载器未识别：检查数据线、核心板USB-JTAG口、供电和驱动，避免误接UART或底板DAP口。
-
-无图：检查SW0、显示器HDMI输入源、TF的FAT32/MBR、根目录BMP和所选bit路径。先用随工程四张测试图，记录等待时长与LED变化。
-
-无声：检查有源音箱电源、AUX输入和音量；当前显示器HDMI无声不代表播放器音频错误。
-
-KEY0/KEY1无效：确认是核心板矩阵按键；按下后松开并等待加载完成。不要连续同时按多个键。
-
-LED逻辑bit7视频锁定、bit6显示有效、bit5轮播、bit4SD就绪；低4位正常0等待、1扫描、2加载、3等待提交、4显示。错误1读超时、2扇区长度、3分区/启动扇区、4BPB、5目录上限、6簇链、7BMP、8写入应答、9截断、10无图、11整帧超时。正常与错误部分编码共用，需结合屏幕现象判断；LED电平极性按板卡电路核实。
-
-验证证据见[validation/VALIDATION.md](validation/VALIDATION.md)。top_diag.v仅保留为诊断源码，不列入正常GUI工程。
+用户可用相同素材至少20轮切换比较，观察结束后干净、无异常闪屏/花纹、测试音持续。数字回归通过不能替代显示器响应或外部接口实测；若停止后仍残留或LED变0xC，记录素材与阶段继续定位。

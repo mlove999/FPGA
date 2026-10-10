@@ -1,0 +1,9 @@
+{
+  "phases": 121,
+  "horizontal_samples": 77440,
+  "maximum_texel_rounding_difference": 1,
+  "vertical_samples": 37171200,
+  "maximum_vertical_texel_rounding_difference": 2,
+  "old_orthographic_span_upper_bound": 450720,
+  "pass": true
+}

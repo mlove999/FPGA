@@ -26,6 +26,7 @@ for path in paths:
   include=Path(target)
   if not include.is_absolute():include=(root/path).parent/include
   assert include.is_file(), f'Missing include {target}'
+  assert include.resolve().is_relative_to(root.resolve()), f'External include dependency {target}'
 mods=[]
 for path in paths:
  mods+=re.findall(r'^\s*module\s+(\w+)',(root/path).read_text(encoding='utf-8',errors='replace'),re.M)

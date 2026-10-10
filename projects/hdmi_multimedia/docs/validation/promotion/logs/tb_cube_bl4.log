@@ -1,0 +1,27 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Fri Oct  9 21:35:41 2026
+# Process ID: 50520
+# Current directory: E:/Desktop/FPGA/temp/m0_player_release_work/build/bl4_fixed
+# Command line: xsim.exe -log tb_cube_bl4.log -mode tcl -source {xsim.dir/tb_cube_bl4/xsim_script.tcl}
+# Log file: E:/Desktop/FPGA/temp/m0_player_release_work/build/bl4_fixed/tb_cube_bl4.log
+# Journal file: E:/Desktop/FPGA/temp/m0_player_release_work/build/bl4_fixed\xsim.jou
+# Running On: Lin-s-desktop, OS: Windows, CPU Frequency: 3094 MHz, CPU Physical cores: 16, Host memory: 16849 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_cube_bl4/xsim_script.tcl
+# xsim {tb_cube_bl4} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS cube full frame phase=4 seam=637 reads=325932: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=17 seam=590 reads=442596: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=60 seam=320 reads=441544: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=103 seam=50 reads=440544: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=116 seam=3 reads=321312: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube BL4: adjacent Y-rotated faces, full-resolution mapping, gains, page boundaries, buffer directions and stalls
+$finish called at time : 82012280 ns : File "E:/Desktop/FPGA/temp/m0_player_release_work/tb/tb_cube_bl4.sv" Line 137
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:22 . Memory (MB): peak = 207.316 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Oct  9 21:36:06 2026...

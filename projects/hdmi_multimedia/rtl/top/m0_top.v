@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-module top #(parameter DIAGNOSTIC=0)(
+module top #(parameter DIAGNOSTIC=0,parameter DIRECT_MODE=0,parameter TRANSITION_DURATION=1)(
     input clk,input rst_n,input [3:0] key_col,output [3:0] key_row,
     output [7:0] led,output audio_pwm,
     output HDMI_CLK_P,output HDMI_D0_P,output HDMI_D1_P,output HDMI_D2_P,
@@ -48,12 +48,14 @@ module top #(parameter DIAGNOSTIC=0)(
         .write_req(write_req),.write_req_ack(write_ack_sd),.pixel_valid(pixel_valid),.pixel(pixel_data),.pixel_ready(pixel_ready),
         .sec_req(sec_req),.sec_addr(sec_addr),.sec_data(sec_data),.sec_valid(sec_valid),.sec_end(sec_end));
     wire commit_req,commit_buf,commit_ack,display_buf,display_valid,auto_enabled;
+    wire target_buffer,transition_active,read_underflow;
+    wire [7:0] cube_phase;
     wire frame_written;
     reg finish_toggle;
     always @(posedge memclk or posedge rst_mem)
         if(rst_mem)finish_toggle<=0;
         else if(frame_written)finish_toggle<=~finish_toggle;
-    m0_player_control #(.CLOCK_HZ(25000000)) control(
+    m0_player_control #(.CLOCK_HZ(25000000),.AUTO_DEFAULT(1)) control(
         .clk(sdclk),.rst(rst_sd),.key_next(next_n),.key_auto(auto_n),.sd_ready(sd_ready),
         .reader_ready(reader_ready),.scan_done(scan_done),.count(image_count),.source_done(source_done),
         .reader_error(reader_error),.write_finish_toggle(finish_toggle),.commit_ack(commit_ack),
@@ -70,11 +72,17 @@ module top #(parameter DIAGNOSTIC=0)(
         else begin read_ack_meta<=read_ack;read_ack_pixel<=read_ack_meta;end
     video_timing_data timing(.video_clk(pixelclk),.rst(rst_pixel),.read_req(read_req),
         .read_req_ack(read_ack_pixel),.hs(hs0),.vs(vs0),.de(de0));
-    m0_frame_commit commit(pixelclk,rst_pixel,vs0,commit_req,commit_buf,commit_ack,display_buf,display_valid);
-    wire [31:0] read_data;
-    wire [23:0] rgb;
-    video_delay delay_video(.video_clk(pixelclk),.rst(rst_pixel),.read_en(read_en),.read_data(read_data[31:8]),
+    m0_cube_transition commit(.clk(pixelclk),.rst(rst_pixel),.vs(vs0),
+        .request_toggle(commit_req),.request_buf(commit_buf),.direct_mode(DIRECT_MODE!=0),
+        .duration(TRANSITION_DURATION[1:0]),.ack_toggle(commit_ack),.buffer(display_buf),
+        .valid(display_valid),.target_buffer(target_buffer),.active(transition_active),
+        .phase(cube_phase));
+    wire [31:0] read_data;wire read_data_valid;
+    wire [23:0] rgb,photo_rgb;wire photo_hs,photo_vs,photo_de;
+    m0_photo_output delay_video(.video_clk(pixelclk),.rst(rst_pixel),.read_en(read_en),.read_data(read_data[31:8]),
+        .read_data_valid(read_data_valid),
         .hs(hs0),.vs(vs0),.de(de0),.hs_r(hs),.vs_r(vs),.de_r(de),.vout_data(rgb));
+    assign photo_hs=hs;assign photo_vs=vs;assign photo_de=de;assign photo_rgb=rgb;
     wire mem_ready,refresh,busy,rd_en,wr_en,rd_valid;
     wire [20:0] rd_addr,wr_addr;
     wire [31:0] wr_data,rd_data;
@@ -85,7 +93,9 @@ module top #(parameter DIAGNOSTIC=0)(
         .App_rd_en(rd_en),.App_rd_addr(rd_addr),.Sdr_rd_en(rd_valid),.Sdr_rd_dout(rd_data),
         .read_clk(pixelclk),.read_req(read_req_delay[2]),.read_req_ack(read_ack),.read_finish(),
         .read_addr_0(21'd0),.read_addr_1(21'd307200),.read_addr_2(21'd0),.read_addr_3(21'd0),
-        .read_addr_index({1'b0,display_buf}),.read_len(21'd307200),.read_en(read_en),.read_data(read_data),
+        .phase(cube_phase),.target_buffer(target_buffer),.read_underflow(read_underflow),
+        .read_data_valid(read_data_valid),
+        .read_addr_index({1'b0,display_buf}),.read_len(21'd307200),.read_en(read_en && display_valid),.read_data(read_data),
         .App_wr_en(wr_en),.App_wr_addr(wr_addr),.App_wr_din(wr_data),.App_wr_dm(wr_dm),
         .write_clk(sdclk),.write_req(write_req),.write_req_ack(write_ack),.write_finish(frame_written),
         .write_addr_0(21'd0),.write_addr_1(21'd307200),.write_addr_2(21'd0),.write_addr_3(21'd0),
@@ -98,13 +108,13 @@ module top #(parameter DIAGNOSTIC=0)(
     end else begin : no_framebuffer
         assign mem_ready=0;assign refresh=0;assign busy=0;assign rd_valid=0;assign rd_data=0;
         assign read_ack=0;assign write_ack=0;assign pixel_ready=0;assign frame_written=0;
-        assign read_data=0;assign rd_en=0;assign wr_en=0;assign rd_addr=0;assign wr_addr=0;
+        assign read_data=0;assign read_data_valid=0;assign read_underflow=0;assign rd_en=0;assign wr_en=0;assign rd_addr=0;assign wr_addr=0;
         assign wr_data=0;assign wr_dm=0;
     end endgenerate
     wire axis_user,axis_valid,axis_last,axis_ready,video_locked;
     wire [23:0] axis_data;
-    video_rgb_to_axis_640x480 axis(.I_clk(pixelclk),.I_rst(rst_pixel),.I_vs(vs),.I_de(de),
-        .I_rgb(display_valid?rgb:24'd0),.O_video_user(axis_user),.O_video_valid(axis_valid),
+    video_rgb_to_axis_640x480 axis(.I_clk(pixelclk),.I_rst(rst_pixel),.I_vs(photo_vs),.I_de(photo_de),
+        .I_rgb(display_valid?photo_rgb:24'd0),.O_video_user(axis_user),.O_video_valid(axis_valid),
         .O_video_last(axis_last),.O_video_data(axis_data));
     wire audio_valid,acr_valid;
     wire [23:0] pcm;
@@ -132,7 +142,7 @@ module top #(parameter DIAGNOSTIC=0)(
     // LEDs are indicators only; synchronize statuses into the 50MHz domain.
     reg [7:0] led0,led1;
     wire [7:0] status_bus=DIAGNOSTIC?{video_lock,sys_lock,6'b000001}:
-        {video_locked,display_valid,auto_enabled,sd_ready,status};
+        {video_locked,display_valid,auto_enabled,sd_ready,(read_underflow?4'd12:status)};
     always @(posedge clk or negedge rst_n)
         if(!rst_n)begin led0<=0;led1<=0;end
         else begin led0<=status_bus;led1<=led0;end

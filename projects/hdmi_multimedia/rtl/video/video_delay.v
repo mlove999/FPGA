@@ -50,3 +50,27 @@ always @(posedge video_clk or posedge rst)begin
     end
 end
 endmodule
+
+// Never repeat a stale B texel when FIFO data is missing on the next line.
+// Any damaged frame is blanked to its end, then VS and the read handshake reset it.
+module m0_photo_output(
+    input video_clk,input rst,output read_en,input [23:0] read_data,
+    input read_data_valid,input hs,input vs,input de,
+    output hs_r,output vs_r,output de_r,output reg [23:0] vout_data
+);
+    reg [20:0] hs_d,vs_d,de_d;
+    reg poisoned,vs_prev;
+    assign read_en=de_d[18];
+    assign hs_r=hs_d[20];assign vs_r=vs_d[20];assign de_r=de_d[20];
+    always @(posedge video_clk or posedge rst)begin
+        if(rst)begin
+            hs_d<=0;vs_d<=0;de_d<=0;vout_data<=0;poisoned<=0;vs_prev<=0;
+        end else begin
+            hs_d<={hs_d[19:0],hs};vs_d<={vs_d[19:0],vs};de_d<={de_d[19:0],de};vs_prev<=vs;
+            if(vs_prev && !vs)poisoned<=0;
+            else if(de_d[19] && !read_data_valid)poisoned<=1;
+            if(de_d[19] && read_data_valid && !poisoned)vout_data<=read_data;
+            else vout_data<=0;
+        end
+    end
+endmodule

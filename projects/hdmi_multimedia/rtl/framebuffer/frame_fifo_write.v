@@ -76,14 +76,14 @@ reg [BURST_BITS - 1:0]				burst_cnt;
 wire								wr_burst_finish;
 
 reg App_wr_en_r;
-reg App_wr_en_d0;
+reg App_wr_en_d0; reg [4:0] tail_guard;
 
 wire into_burst;
 assign into_burst = (((write_len_latch <= (rdusedw + write_cnt))||rdusedw > BURST_SIZE) && ~App_rd_busy);//当rd在突发时不会进入burst
 
 assign App_wr_addr = {App_wr_addr_r[ADDR_BITS - 1:0]};
 //assign O_wr_busy = (state != S_IDLE || (S_IDLE && write_req_d2));
-assign O_wr_busy = (state == S_WRITE_BURST || (state == S_CHECK_FIFO && into_burst));//在突发，或者将要突发，则显示busy
+assign O_wr_busy = (state == S_WRITE_BURST || state == S_WRITE_BURST_END || (state == S_CHECK_FIFO && into_burst));//在突发，或者将要突发，则显示busy
 assign wr_burst_finish = (burst_cnt >= BURST_SIZE);
 assign write_finish = (state == S_END) ? 1'b1 : 1'b0;            //write finish at state 'S_END'
 assign App_wr_en = App_wr_en_d0;
@@ -175,7 +175,7 @@ always@(posedge mem_clk or posedge rst)
 begin
 	if(rst == 1'b1)
 	begin
-		state <= S_IDLE;
+		state <= S_IDLE; tail_guard <= 0;
 		write_len_latch <= ZERO[ADDR_BITS - 1:0];
 		
 		//wr_burst_addr <= ZERO[ADDR_BITS - 1:0];
@@ -256,7 +256,7 @@ begin
 				if(wr_burst_finish == 1'b1)
 				begin
 					App_wr_en_r <= 1'b0;
-					state <= S_WRITE_BURST_END;
+					state <= S_WRITE_BURST_END; tail_guard <= 0;
 					//write counter + burst length
 					write_cnt <= write_cnt + BURST_SIZE[ADDR_BITS - 1:0];
 					//the next burst write address is generated
@@ -265,6 +265,8 @@ begin
 			end
 			S_WRITE_BURST_END:
 			begin
+                if(tail_guard<16)tail_guard<=tail_guard+1'b1;
+                else begin
 				//if there is a write request at this time, enter the 'S_ACK' state
 				if(write_req_d2 == 1'b1)
 				begin
@@ -281,12 +283,15 @@ begin
 					state <= S_END;
 				end
 			end
-			S_END:
+			end
+            S_END:
 			begin
-				state <= S_IDLE;
+				state <= S_IDLE; tail_guard <= 0;
 			end
 			default:
-				state <= S_IDLE;
+				begin state <= S_IDLE; tail_guard <= 0; end
 		endcase
 end
 endmodule
+
+

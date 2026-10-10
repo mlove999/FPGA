@@ -88,9 +88,9 @@
 - Codex不自动从.agents/config.toml加载原生项目配置；指导依靠本文与技能，不能覆盖托管权限。
 
 ## 当前状态与下一阶段
-- 当前正式工程为初始版本V1.0：projects/hdmi_multimedia，TD入口project/m0_player.al，顶层top，器件EG4S20BG256。
-- 发布镜像release/fixed/player/m0_player.bit保持用户确认成功的内容；用户报告基础功能上板成功。
-- 初始版支持根目录最多4张BMP、切图、轮播和HDMI/PWM测试音。WAV、菜单、字幕、FFT、卡片转场及Flash固化尚未完成。
+- 当前正式工程为用户确认的立方体向左旋转发布版（2026-10-09）：projects/hdmi_multimedia，TD入口project/m0_player.al，顶层top，器件EG4S20BG256。
+- 当前镜像release/cube/player/m0_player.bit，SHA256以9d0ad036开头，与用户确认的Switch候选逐字节一致；原release/fixed/player中的V1.0镜像保持不变。
+- 当前支持PHOTO优先、最多4张BMP、切图、默认轮播、立方体转场和HDMI/PWM测试音。四拍读取/FIFO保护及运动速度优化已同步；WAV、菜单、字幕、FFT及Flash固化尚未完成。
 - 开发者先读explain/13_开发者快速上手与工作区指南.md，最终扩展需求以第11篇V1.1清单为准；V1.1是需求版本，不是已实现工程版本。
-- 默认构建副本temp/m0_player_fixed_work；新功能使用独立temp候选，按明确批准范围发布到projects。
+- 当前正式脚本构建副本temp/m0_player_release_work；旧temp/m0_player_fixed_work仅作历史，新功能使用独立temp候选。最新迁移验证见projects/hdmi_multimedia/docs/VALIDATION.md，按明确批准范围发布到projects。
 - 保留实现报告和行为验证日志。外部IO完整时序、HDMI音频具体实测设备条件及Flash方案仍待核实。

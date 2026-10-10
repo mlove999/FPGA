@@ -1,0 +1,182 @@
+{
+  "tests": [
+    "tb_audio_video",
+    "tb_commit",
+    "tb_control",
+    "tb_spi",
+    "tb_fat32",
+    "tb_fat32_mbr",
+    "tb_fat32_bad_bpb",
+    "tb_fat32_bad_bmp",
+    "tb_fat32_short_sector",
+    "tb_fat32_timeout",
+    "tb_fat32_short_chain",
+    "tb_cube_control",
+    "tb_cube_stream",
+    "tb_fat32_photo",
+    "tb_fat32_empty_photo",
+    "tb_control_busy",
+    "tb_photo_invalid",
+    "tb_framebuffer_rw",
+    "tb_cube_stalls",
+    "tb_cube_live",
+    "tb_cube_peak",
+    "tb_cube_bl4"
+  ],
+  "resources": {
+    "lut": {
+      "used": 7152,
+      "total": 19600,
+      "remaining": 12448,
+      "percent": 36.49
+    },
+    "reg": {
+      "used": 4551,
+      "total": 19600,
+      "remaining": 15049,
+      "percent": 23.22
+    },
+    "bram": {
+      "used": 28,
+      "total": 64,
+      "remaining": 36,
+      "percent": 43.75
+    },
+    "dsp": {
+      "used": 4,
+      "total": 29,
+      "remaining": 25,
+      "percent": 13.79
+    },
+    "pll": {
+      "used": 2,
+      "total": 4,
+      "remaining": 2,
+      "percent": 50.0
+    }
+  },
+  "setup_wns_ns": 1.935,
+  "hold_wns_ns": 0.003,
+  "geometry": {
+    "phases": 121,
+    "horizontal_samples": 77440,
+    "maximum_texel_rounding_difference": 1,
+    "vertical_samples": 37171200,
+    "maximum_vertical_texel_rounding_difference": 2,
+    "old_orthographic_span_upper_bound": 450720,
+    "pass": true
+  },
+  "motion": {
+    "baseline": {
+      "duration_frames": 60,
+      "duration_seconds": 1.008,
+      "max_seam_step_px": 18,
+      "mean_seam_step_px": 10.666666666666666,
+      "max_angle_step_degrees": 2.2491666666666745,
+      "max_gain_step_q8": 11
+    },
+    "candidate": {
+      "duration_frames": 60,
+      "duration_seconds": 1.008,
+      "max_seam_step_px": 13,
+      "mean_seam_step_px": 10.666666666666666,
+      "max_angle_step_degrees": 1.9313884757112252,
+      "max_gain_step_q8": 13
+    },
+    "board_result": "not tested",
+    "interpretation": "Lower peak motion; no measured LCD response or verified physical ghost reduction"
+  },
+  "warp_budget": {
+    "maximum_raw_upper_bound": 447984,
+    "worst_phase": {
+      "phase": 82,
+      "raw_upper_bound": 445176,
+      "batches_upper_bound": 7075,
+      "black_pixels": 1748,
+      "cycles_estimate": 592264
+    },
+    "available_memory_cycles_per_display_frame": 672000,
+    "note": "Work estimate excludes refresh/writes; real testbench latency/stalls and board measurement are required"
+  },
+  "flash_fix": {
+    "render_fifo_depth": 4096,
+    "old_depth": 512,
+    "write_tail_guard_cycles": 16,
+    "maximum_tested_extra_return_gap_cycles": 1024,
+    "gap_microseconds_at_40MHz": 25.6,
+    "invalid_policy": "blank remainder of damaged frame; reset at VS; never repeat stale FIFO data",
+    "board_feedback": "D2-D7 on / D0-D1 off => low nibble 0xC, latched read underflow"
+  },
+  "arc_fix": {
+    "vendor_read_group_words": 4,
+    "aligned_batch_start": true,
+    "complete_group_tail": true,
+    "extra_words_discarded_by_tags": true,
+    "old_model_reproduced_error": "phase4 pixel2 got000039 expected040039",
+    "command_probe": "Historical candidate evidence: length1/2/3 delayed-valid without READ; length4 one READ; not rerun for path migration",
+    "command_probe_limit": "mapped command netlist, modeled PAD registers, init/timer bypass; no electrical timing or full SDRAM model"
+  },
+  "animation": {
+    "projection": "orthographic X with weak perspective Y trapezoids",
+    "axis": "Y",
+    "direction": "left",
+    "a_degrees": [
+      0,
+      -90
+    ],
+    "b_degrees": [
+      90,
+      0
+    ],
+    "ease": "15 percent quadratic seam ramps; angle=acos((1-2*q)/sqrt(2))-pi/4",
+    "a_gain": "1-ease**3",
+    "b_gain": "1-(1-ease)**3",
+    "default_frames": 60,
+    "default_seconds": 1.008
+  },
+  "bit_sha256": "bbf231cf603e4a1930dc14a23fea33bbc962c1a644d24ba1cbdc42b01bdb4f73",
+  "source_sha256": {
+    "rtl/video/hdmi_phy_wrapper.v": "416b082b0987001bdbc0a7e20a557cb8fb1dca34e25dc881e6d28a8cb3cf4300",
+    "rtl/video/lane_lvds_10_1.v": "de9529321354f04837e051d0ec1681cf44783d4be3284703a788e081147500bc",
+    "ip/hdmi/hdmi_1_4b_transmitter_core_wrapper.enc.v": "867e0b0bdd874bc383d00918c9e1be3fe01edf41f343b6a0d73e262776596a63",
+    "rtl/video/color_bar.v": "0e101c468416d37e2069537d9d51e82ba14ef3c41616417abaa90fd2a6a9fcdb",
+    "rtl/framebuffer/m0_cube_reader.v": "d4cd19d9abfbf1c01d3df200389193bd2fd65c6a39e273616690ebad7ad66e6e",
+    "rtl/framebuffer/frame_fifo_write.v": "33bef1aa914ff8c935705994a1aa391a5827a6760b5a3fea1b828043abc7b3a3",
+    "rtl/framebuffer/frame_read_write.v": "b6a597972c5cde9ca98c296e66188f6c391a14cc76e321377a3a447d4f364132",
+    "rtl/video/video_delay.v": "2488f1b83f01481f5e0e6a5a0d1f78b1431139de41b77bdbc058703e3934c161",
+    "rtl/video/video_timing_data.v": "7f9dcece6353b554167018aa8d9e632aa61a036d4a68470befb68f720e238447",
+    "rtl/video/video_rgb_to_axis_640x480.v": "aacbe5effb5c7fad8a5c1f83a032334186b04c68527be25ec8b6e3f8d4de425b",
+    "rtl/storage/sd_card_cmd.v": "a1a50502afd4e8b238b0627cd5f204c04738e761d49ab48f33da35e22ba4a5fa",
+    "rtl/storage/sd_card_sec_read_write.v": "c21c74e39d70f7b5df6e849d1611d21d5871c74a96dc5cd1076f7d24b7bffbc3",
+    "rtl/storage/sd_card_top.v": "d5031b5b809a8df0a2c8cca194a511c5f74236e810cbe5e8436359f9e5f26a39",
+    "rtl/storage/spi_master.v": "1e7b67425af6511aa6ae222206b038a129b07ff6cf366c871292f7f3e5c9f07b",
+    "rtl/framebuffer/sdram.v": "2501658b04960657dc4670fb541dec726a3688b91b2b20780df85c2868077d6c",
+    "ip/sdram/sdr_as_ram.enc.v": "4a14791dcadfb938036c36f1fc4541f949954385f6e75e2dd142a0a1a70d1c36",
+    "ip/sdram/sdr_init_ref.enc.v": "ad9b428987485d9eef4fffbe94b9fda217698bfdd300f5f666d79489fd673607",
+    "ip/sdram/sdr_wrrd.enc.v": "c7d7fe07d75f66aa88d9f986b3006319c995162434f104f9990664b374cdfdd2",
+    "rtl/audio/m0_audio.v": "0025e6c66245e375e77927ad62da7dc2659e6e73213b300cc2da59aac1cbf869",
+    "rtl/storage/m0_fat32_bmp.v": "e8655a709d013fbd1475a3ab1edc1d063d4afda267c54b2ac52064835a137cc3",
+    "rtl/input/m0_keyboard.v": "0d8b4b7d047af76a62a293bc06f5d5257a39db2b5dcc0a4876897f8a78671660",
+    "rtl/control/m0_player_control.v": "ec2a5653dc5dbe72a6b4f69426ced51e6cab7714e62bc3a93917278d903d1b37",
+    "rtl/common/m0_reset_sync.v": "e7920a8bcfd186bcdd45825be5b4a073129904916a2d22b73e0c0bdff3f3f531",
+    "rtl/top/m0_top.v": "cf72908488cbd1af229864700048748d8e90a285f8cc82cfdf5acb29ee97d3ae",
+    "ip/write_fifo/afifo_16_32_256.v": "c866f68a9d200b31b785efff9d324524c65054691ec7a7bea7aa95f1a04b9362",
+    "ip/read_fifo/afifo_32_16_256.v": "87712706bc79b13326701ac3deb721140fe1406b8b86c827d750af3f3d139d61",
+    "ip/sys_pll/sys_pll.v": "b3bc68f751bc78e55e915659babea691bfeb8fb783e26954ebd5e2d7ef6ffda8",
+    "ip/video_pll/video_pll.v": "07803719b18231ccd649b9de319d19ce9b550003c69e1f209686e6a3232b6799",
+    "rtl/input/key_press_debounce.v": "4b8f1818517f495385d4c67166f4e6a6469132a7f5474b37c98d92ba9ef96b4f",
+    "rtl/top/top_diag.v": "e2fe6f6251dce2d88ffdf85cc187b24aeaff5e7f0842259dbfce7fa6d4372951",
+    "rtl/control/m0_cube_transition.v": "9ba2091e42e0117cf2b3aa69d44114b555b2fe5c96cd0ef390bd1085c8a96606",
+    "rtl/control/m0_cube_geometry.v": "c4dd5a2910ec30eae1aa7e3fc07bfdeda835ebf9e7fb6046d4d62dbf3d8443f0",
+    "constraints/pin.adc": "a1fe6636f9379497d08fbf2622a70e07b5375707673694555fbc1d0ebc8da4b1",
+    "constraints/timing.sdc": "53980743d9da306a02d09a635ca261f40269dd2e059f8da4baa936bd65c3a1c6",
+    "project/m0_player.al": "ebce68851a1f76f7255f26d42500fb2f446f7c63b8838a086f60c2570d279f01"
+  },
+  "limitations": [
+    "No board download/test",
+    "SDRAM app-interface simulation model; encrypted full-chain simulation not proven",
+    "Inherited external IO timing budget not fully constrained/verified",
+    "Motion peak reduced; LCD response and physical ghosting reduction not measured",
+    "PHOTO retains baseline four-entry limit; 32-entry sorted library/menu/preload are separate work"
+  ]
+}

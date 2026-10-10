@@ -1,5 +1,6 @@
 # Single-run official Tcl flow: all outputs stay in candidate/build/player.
 set root [file normalize [file join [file dirname [info script]] ..]]
+if {[file tail [file dirname $root]] ne "temp"} {error "Use scripts/run_build.ps1 to prepare a temp workspace first"}
 if {![info exists build_kind]} {set build_kind player}
 if {$build_kind eq "diagnostic"} {set build_top top_diag} else {set build_top top}
 set prefix m0_$build_kind

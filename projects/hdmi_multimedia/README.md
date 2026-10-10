@@ -1,54 +1,40 @@
 # m0_player：大拇指EG4S20＋M0底板播放器
 
-板卡参赛口径：用户于2026-10-09确认已向赛事方核实，**大拇指EG4S20核心板＋M0底板可以用于本赛题**。
+当前为用户确认的立方体向左旋转发布版（2026-10-09），已从 `Switch` 候选同步正式工程。器件EG4S20BG256、50MHz输入，板卡为大拇指EG4S20核心板＋M0底板。当前不是完整V1.1赛题功能集，WAV、字幕、FFT、菜单与Flash仍待实现。
 
-当前工程作为 **初始版本 V1.0**，用户已确认基础功能上板成功。后续扩展从此基线开发。TF素材独立放在 [../tf_test_media/](../tf_test_media/README.md)，构建输出仍使用temp副本。
+## 使用入口
 
-## 打开与使用
+- TD工程：[project/m0_player.al](project/m0_player.al)，顶层 **top**；用于查看源码。
+- 当前已确认镜像：[release/cube/player/m0_player.bit](release/cube/player/m0_player.bit)。SHA256：`9d0ad036ec2ec748500a7cd311bb2c2376f0f9bf00acf287f2d187470235ee42`。
+- [使用说明](docs/USAGE.md)、[正式迁移验证](docs/VALIDATION.md)、[候选原始验证](docs/validation/cube/verification.json)。
+- 原V1.0基础镜像仍在 [release/fixed/player/](release/fixed/player/)，不是本次立方体版本。
 
-- TD6.2.1入口：[project/m0_player.al](project/m0_player.al)，器件EG4S20BG256，顶层模块 **top**。
-- 本次确认成功的GUI镜像：[release/fixed/player/m0_player.bit](release/fixed/player/m0_player.bit)。
-- 使用说明：[docs/USAGE.md](docs/USAGE.md)。
-- 逐文件解释：[第09篇](../../explain/09_m0_player逐文件源码与模块连接详解.md)。
+KEY0下一张、KEY1轮播开关、SW0复位。默认轮播开启、停留5秒；切换为向左90°立方体旋转和双面淡化，默认60帧约1.008秒。屏幕棱边前15%加速、中70%匀速、后15%减速，最大13像素/帧。PHOTO目录优先，最多4张640×480、24-bit、正高度、BI_RGB BMP。HDMI/PWM输出1kHz测试音；当前没有WAV背景音乐。
 
-KEY0下一张，KEY1开关自动轮播，SW0复位。TF使用FAT32根目录，最多4张640×480、24-bit、正高度、BI_RGB BMP；HDMI与M0 PWM输出同源1kHz测试音。Flash、OSD、淡入淡出和频谱尚未完成。
+## 构建与验证
 
-## 目录
-
-```text
-rtl/top/          板级集成
-rtl/control/      播放调度与帧边界提交
-rtl/input/        矩阵扫描与去抖
-rtl/storage/      SPI、SD、FAT32/BMP
-rtl/framebuffer/  帧读写调度与SDRAM封装
-rtl/video/        时序、像素流、HDMI PHY
-rtl/audio/        PCM、PWM、ACR
-rtl/common/       复位同步
-ip/               厂家生成及加密代码
-constraints/      M0引脚与时序约束
-project/          唯一TD播放器工程入口
-tb/               行为自检
-scripts/          准备副本、检查、构建和仿真
-assets/           测试图片
-release/fixed/    本次GUI发布镜像和报告
-docs/             操作、结构与验证说明
-```
-
-GUI工程不列`top_diag.v`；文件仍保留用于诊断。部分厂家`.ipc`/VHDL与实际Verilog参数不一致，使用现有Verilog，不重新生成IP。
-
-## 构建
-
-正式工程用于保存源码和发布镜像。需要重新构建时先准备temp副本：
+在工作区根目录运行：
 
 ```powershell
-& 'E:/Desktop/FPGA/projects/hdmi_multimedia/scripts/run_build.ps1'
-& 'E:/Desktop/FPGA/projects/hdmi_multimedia/scripts/run_sim.ps1'
+python projects/hdmi_multimedia/scripts/prepare_workspace.py
+python projects/hdmi_multimedia/scripts/check_layout.py
+& projects/hdmi_multimedia/scripts/run_build.ps1
+& projects/hdmi_multimedia/scripts/run_sim.ps1
+python projects/hdmi_multimedia/scripts/verify_release.py
 ```
 
-脚本将副本放到`temp/m0_player_fixed_work`。GUI编译也打开该副本的`project/m0_player.al`，不要在projects执行Run All。GUI bit位于该副本`project/m0_player_Runs/phy_1/m0_player.bit`；脚本bit位于`build/player/m0_player.bit`。重新编译不会覆盖release中的已确认镜像。
+正式脚本准备独立 `temp/m0_player_release_work`，不再复用旧的fixed_work副本。只复制正式源码、IP、约束、工程和验证脚本，重定位include及.al路径；同内容文件不重复写入，构建与仿真输出全部进入temp。`verify_release.py`从正式入口运行也会核查temp副本。Python需numpy/Pillow；默认使用PATH中的python，可用 `-Python` 指定解释器；TD可用 `-TdHome` 或ANLOGIC_TD_HOME，默认E:/Anlogic/TD6.2.1；XSim可用 `-SimBin`，默认E:/vivado2023.2/Vivado/2023.2/bin。
 
-## 验证与发布
+GUI重新编译先执行prepare_workspace.py，然后在TD打开 **temp/m0_player_release_work/project/m0_player.al** 并执行Run All。脚本bit在build/player，GUI bit在project/m0_player_Runs/phy_1，两者都是temp副本里的输出；重新构建不会自动覆盖release。构建输出不能写入projects。
 
-初始发布镜像由用户确认成功，Setup WNS1.808ns、Hold WNS0.003ns；LUT12414/19600、REG7967/19600、BRAM18/64、DSP0。发布bit保持原样，release/fixed为现有目录名，不表示需要继续应用补丁。
+本次正式.al打开及脚本完整构建已验证；手工GUI Run All未复跑。用td_commands_prompt手工launch_runs时发现本机生成错误的启动器路径，补查不计通过；优先使用上述run_build.ps1完成重新构建，失败证据和原因见docs/VALIDATION.md。
 
-完整验证范围见[初始版本验证说明](docs/VALIDATION.md)。外部IO完整时序、加密IP端到端仿真与HDMI音频专门实测仍有未验证项。
+实际合成清单为scripts/source_manifest.json（32个HDL输入）；GUI为35个引用，top_diag.v不列入GUI，必须以top作为顶层。headers为AutoExcluded正常，任何必要模块被排除都会被check_layout拒绝。厂家FIFO/PLL的.ipc/VHDL保留归档，当前实际使用Verilog；不要重新生成IP，以免覆盖4096深度及已验证参数。
+
+## 目录与版本
+
+rtl按top/control/input/storage/framebuffer/video/audio/common分层；ip为厂家代码，constraints为目标板约束，project为TD入口，tb和scripts为回归与构建；assets/test_bmps保留基础测试图。docs/validation/cube保留候选原始证据，docs/validation/promotion记录正式迁移后的新证据；候选日志中的temp/m0_cube_switch路径属于生成时历史。
+
+源码与确认镜像的来源见docs/validation/cube/promotion_receipt.json。原正式工程完整备份在temp/m0_player_promotion/before_publish；原基础发布镜像保留不动。正式迁移验证状态以docs/VALIDATION.md为准，不将候选通过代替重新构建证据。
+
+板卡参赛口径：用户已于2026-10-09确认赛事方允许该板。外部IO完整时序及加密IP全链路仿真限制仍存在；本次不下载、不烧Flash、不写TF。

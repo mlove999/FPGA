@@ -1,0 +1,100 @@
+============================================================
+   Tang Dynasty, V6.2.168116
+   Copyright (c) 2012-2025 Anlogic Inc.
+   Executable = E:/Anlogic/TD6.2.1/bin/td_commands_prompt.exe
+   Built at =   16:32:07 Jun 12 2025
+   Run by =     ljy
+   Run Date =   Fri Oct  9 21:40:20 2026
+
+   Run on =     LIN-S-DESKTOP
+============================================================
+td > RUN-1002 : start command "open_project E:/Desktop/FPGA/temp/m0_player_release_work/project/m0_player.al"
+RUN-1002 : start command "commit_param -step design"
+RUN-1001 : Print Global Property
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   Parameters   |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------
+RUN-1001 :   enable_seed  |    off     |       off        |        
+RUN-1001 :     message    |  standard  |     standard     |        
+RUN-1001 :   qor_monitor  |     on     |        on        |        
+RUN-1001 :   syn_ip_flow  |    off     |       off        |        
+RUN-1001 :     thread     |    auto    |       auto       |        
+RUN-1001 : --------------------------------------------------------
+RUN-1001 : Print Design Property
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :       Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : ----------------------------------------------------------------
+RUN-1001 :   default_reg_initial  |    auto    |       auto       |        
+RUN-1001 :    hdl_warning_level   |   normal   |      normal      |        
+RUN-1001 : ----------------------------------------------------------------
+HDL-1007 : analyze verilog file ../rtl/video/hdmi_phy_wrapper.v
+HDL-1007 : analyze verilog file ../rtl/video/lane_lvds_10_1.v
+HDL-1007 : analyze verilog file ../ip/hdmi/hdmi_1_4b_transmitter_core_wrapper.enc.v
+Copyright (c) 1998-2019 The OpenSSL Project.  All rights reserved.
+This product includes software developed by the OpenSSL Project
+for use in the OpenSSL Toolkit (http://www.openssl.org/)
+Copyright (C) 1995-1998 Eric Young (eay@cryptsoft.com)
+All rights reserved.
+This product includes cryptographic software written by Eric Young (eay@cryptsoft.com)
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../ip/hdmi/hdmi_1_4b_transmitter_core_wrapper.enc.v(2614)
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../ip/hdmi/hdmi_1_4b_transmitter_core_wrapper.enc.v(2716)
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../ip/hdmi/hdmi_1_4b_transmitter_core_wrapper.enc.v(2724)
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../ip/hdmi/hdmi_1_4b_transmitter_core_wrapper.enc.v(4936)
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../ip/hdmi/hdmi_1_4b_transmitter_core_wrapper.enc.v(5989)
+HDL-1007 : back to file '../ip/hdmi/hdmi_1_4b_transmitter_core_wrapper.enc.v' in ../ip/hdmi/hdmi_1_4b_transmitter_core_wrapper.enc.v(77)
+HDL-1007 : analyze verilog file ../rtl/video/color_bar.v
+HDL-1007 : analyze included file E:/Desktop/FPGA/temp/m0_player_release_work/rtl/video/video_define.v in ../rtl/video/color_bar.v(2)
+HDL-1007 : back to file '../rtl/video/color_bar.v' in ../rtl/video/color_bar.v(2)
+HDL-1007 : analyze verilog file ../rtl/framebuffer/m0_cube_reader.v
+HDL-1007 : analyze verilog file ../rtl/framebuffer/frame_fifo_write.v
+HDL-1007 : analyze verilog file ../rtl/framebuffer/frame_read_write.v
+HDL-1007 : analyze verilog file ../rtl/video/video_delay.v
+HDL-1007 : analyze verilog file ../rtl/video/video_timing_data.v
+HDL-1007 : analyze verilog file ../rtl/video/video_rgb_to_axis_640x480.v
+HDL-1007 : analyze verilog file ../rtl/storage/sd_card_cmd.v
+HDL-1007 : analyze verilog file ../rtl/storage/sd_card_sec_read_write.v
+HDL-1007 : analyze verilog file ../rtl/storage/sd_card_top.v
+HDL-1007 : analyze verilog file ../rtl/storage/spi_master.v
+HDL-1007 : analyze verilog file ../rtl/framebuffer/sdram.v
+HDL-1007 : analyze included file E:/Desktop/FPGA/temp/m0_player_release_work/ip/sdram/global_def.v in ../rtl/framebuffer/sdram.v(10)
+HDL-1007 : back to file '../rtl/framebuffer/sdram.v' in ../rtl/framebuffer/sdram.v(10)
+HDL-1007 : undeclared symbol 'SDR_CKE', assumed default net type 'wire' in ../rtl/framebuffer/sdram.v(89)
+HDL-1007 : analyze verilog file ../ip/sdram/sdr_as_ram.enc.v
+HDL-1007 : analyze included file E:/Desktop/FPGA/temp/m0_player_release_work/ip/sdram/global_def.v in ../ip/sdram/sdr_as_ram.enc.v(10)
+HDL-1007 : back to file '../ip/sdram/sdr_as_ram.enc.v' in ../ip/sdram/sdr_as_ram.enc.v(10)
+HDL-1007 : back to file '../ip/sdram/sdr_as_ram.enc.v' in ../ip/sdram/sdr_as_ram.enc.v(45)
+HDL-1007 : analyze verilog file ../ip/sdram/sdr_init_ref.enc.v
+HDL-1007 : analyze included file E:/Desktop/FPGA/temp/m0_player_release_work/ip/sdram/global_def.v in ../ip/sdram/sdr_init_ref.enc.v(11)
+HDL-1007 : back to file '../ip/sdram/sdr_init_ref.enc.v' in ../ip/sdram/sdr_init_ref.enc.v(11)
+HDL-1007 : undeclared symbol '**', assumed default net type '**' in ../ip/sdram/sdr_init_ref.enc.v(57)
+HDL-1007 : back to file '../ip/sdram/sdr_init_ref.enc.v' in ../ip/sdram/sdr_init_ref.enc.v(149)
+HDL-5007 WARNING: concatenation with an unsized literal will be treated as 32 bits in ../ip/sdram/sdr_init_ref.enc.v(47)
+HDL-1007 : analyze verilog file ../ip/sdram/sdr_wrrd.enc.v
+HDL-5007 WARNING: concatenation with an unsized literal will be treated as 32 bits in ../ip/sdram/sdr_wrrd.enc.v(283)
+HDL-1007 : back to file '../ip/sdram/sdr_wrrd.enc.v' in ../ip/sdram/sdr_wrrd.enc.v(19)
+HDL-1007 : analyze verilog file ../rtl/audio/m0_audio.v
+HDL-1007 : analyze verilog file ../rtl/storage/m0_fat32_bmp.v
+HDL-1007 : analyze verilog file ../rtl/input/m0_keyboard.v
+HDL-1007 : analyze verilog file ../rtl/control/m0_player_control.v
+HDL-1007 : analyze verilog file ../rtl/common/m0_reset_sync.v
+HDL-1007 : analyze verilog file ../rtl/top/m0_top.v
+HDL-1007 : analyze verilog file ../ip/write_fifo/afifo_16_32_256.v
+HDL-1007 : analyze verilog file ../ip/read_fifo/afifo_32_16_256.v
+HDL-1007 : analyze verilog file ../ip/sys_pll/sys_pll.v
+HDL-1007 : undeclared symbol 'open', assumed default net type 'wire' in ../ip/sys_pll/sys_pll.v(85)
+HDL-1007 : analyze verilog file ../ip/video_pll/video_pll.v
+HDL-1007 : undeclared symbol 'open', assumed default net type 'wire' in ../ip/video_pll/video_pll.v(78)
+HDL-1007 : analyze verilog file ../rtl/input/key_press_debounce.v
+HDL-1007 : analyze verilog file ../rtl/video/video_define.v
+HDL-1007 : analyze verilog file ../ip/sdram/global_def.v
+HDL-1007 : analyze verilog file ../rtl/control/m0_cube_transition.v
+HDL-1007 : analyze verilog file ../rtl/control/m0_cube_geometry.v
+PRJ-1401 : Successfully analyzed 33 source files.
+RUN-1002 : start command "launch_runs syn_1"
+PRJ-1403 : syn_1 is launched.
+PRJ-1404 : Run log file is E:/Desktop/FPGA/temp/m0_player_release_work/project/m0_player_Runs/syn_1/run.log.
+RUN-1002 : start command "wait_run syn_1 -quiet"
+PRJ-1405 : Waiting for run syn_1 to finish.
+PRJ-1409 : launch_runs syn_1  -jobs 1.
+RUN-1002 : start command "save_best_bits"
+PRJ-1410 : Run syn_1 success.

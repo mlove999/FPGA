@@ -1,0 +1,161 @@
+PASS layout: 32 HDL inputs, 35 TD references; includes/device/top checked
+PASS generated 121 phases: 90-degree adjacent faces, bounds checked for all 77440 viewport pixels
+PASS all cube ROM phases: independent floating-point UV reference, monotonic seam/fade, exact endpoints, bounded source spans
+{
+  "maximum_raw_upper_bound": 447984,
+  "worst_phase": {
+    "phase": 82,
+    "raw_upper_bound": 445176,
+    "batches_upper_bound": 7075,
+    "black_pixels": 1748,
+    "cycles_estimate": 592264
+  },
+  "available_memory_cycles_per_display_frame": 672000,
+  "note": "Work estimate excludes refresh/writes; real testbench latency/stalls and board measurement are required"
+}
+{'baseline': {'duration_frames': 60, 'duration_seconds': 1.008, 'max_seam_step_px': 18, 'mean_seam_step_px': 10.666666666666666, 'max_angle_step_degrees': 2.2491666666666745, 'max_gain_step_q8': 11}, 'candidate': {'duration_frames': 60, 'duration_seconds': 1.008, 'max_seam_step_px': 13, 'mean_seam_step_px': 10.666666666666666, 'max_angle_step_degrees': 1.9313884757112252, 'max_gain_step_q8': 13}, 'board_result': 'not tested', 'interpretation': 'Lower peak motion; no measured LCD response or verified physical ghost reduction'}
+{
+  "tests": [
+    "tb_audio_video",
+    "tb_commit",
+    "tb_control",
+    "tb_spi",
+    "tb_fat32",
+    "tb_fat32_mbr",
+    "tb_fat32_bad_bpb",
+    "tb_fat32_bad_bmp",
+    "tb_fat32_short_sector",
+    "tb_fat32_timeout",
+    "tb_fat32_short_chain",
+    "tb_cube_control",
+    "tb_cube_stream",
+    "tb_fat32_photo",
+    "tb_fat32_empty_photo",
+    "tb_control_busy",
+    "tb_photo_invalid",
+    "tb_framebuffer_rw",
+    "tb_cube_stalls",
+    "tb_cube_live",
+    "tb_cube_peak",
+    "tb_cube_bl4"
+  ],
+  "resources": {
+    "lut": {
+      "used": 7152,
+      "total": 19600,
+      "remaining": 12448,
+      "percent": 36.49
+    },
+    "reg": {
+      "used": 4551,
+      "total": 19600,
+      "remaining": 15049,
+      "percent": 23.22
+    },
+    "bram": {
+      "used": 28,
+      "total": 64,
+      "remaining": 36,
+      "percent": 43.75
+    },
+    "dsp": {
+      "used": 4,
+      "total": 29,
+      "remaining": 25,
+      "percent": 13.79
+    },
+    "pll": {
+      "used": 2,
+      "total": 4,
+      "remaining": 2,
+      "percent": 50.0
+    }
+  },
+  "setup_wns_ns": 1.935,
+  "hold_wns_ns": 0.003,
+  "geometry": {
+    "phases": 121,
+    "horizontal_samples": 77440,
+    "maximum_texel_rounding_difference": 1,
+    "vertical_samples": 37171200,
+    "maximum_vertical_texel_rounding_difference": 2,
+    "old_orthographic_span_upper_bound": 450720,
+    "pass": true
+  },
+  "motion": {
+    "baseline": {
+      "duration_frames": 60,
+      "duration_seconds": 1.008,
+      "max_seam_step_px": 18,
+      "mean_seam_step_px": 10.666666666666666,
+      "max_angle_step_degrees": 2.2491666666666745,
+      "max_gain_step_q8": 11
+    },
+    "candidate": {
+      "duration_frames": 60,
+      "duration_seconds": 1.008,
+      "max_seam_step_px": 13,
+      "mean_seam_step_px": 10.666666666666666,
+      "max_angle_step_degrees": 1.9313884757112252,
+      "max_gain_step_q8": 13
+    },
+    "board_result": "not tested",
+    "interpretation": "Lower peak motion; no measured LCD response or verified physical ghost reduction"
+  },
+  "warp_budget": {
+    "maximum_raw_upper_bound": 447984,
+    "worst_phase": {
+      "phase": 82,
+      "raw_upper_bound": 445176,
+      "batches_upper_bound": 7075,
+      "black_pixels": 1748,
+      "cycles_estimate": 592264
+    },
+    "available_memory_cycles_per_display_frame": 672000,
+    "note": "Work estimate excludes refresh/writes; real testbench latency/stalls and board measurement are required"
+  },
+  "flash_fix": {
+    "render_fifo_depth": 4096,
+    "old_depth": 512,
+    "write_tail_guard_cycles": 16,
+    "maximum_tested_extra_return_gap_cycles": 1024,
+    "gap_microseconds_at_40MHz": 25.6,
+    "invalid_policy": "blank remainder of damaged frame; reset at VS; never repeat stale FIFO data",
+    "board_feedback": "D2-D7 on / D0-D1 off => low nibble 0xC, latched read underflow"
+  },
+  "arc_fix": {
+    "vendor_read_group_words": 4,
+    "aligned_batch_start": true,
+    "complete_group_tail": true,
+    "extra_words_discarded_by_tags": true,
+    "old_model_reproduced_error": "phase4 pixel2 got000039 expected040039",
+    "command_probe": "Historical candidate evidence: length1/2/3 delayed-valid without READ; length4 one READ; not rerun for path migration",
+    "command_probe_limit": "mapped command netlist, modeled PAD registers, init/timer bypass; no electrical timing or full SDRAM model"
+  },
+  "animation": {
+    "projection": "orthographic X with weak perspective Y trapezoids",
+    "axis": "Y",
+    "direction": "left",
+    "a_degrees": [
+      0,
+      -90
+    ],
+    "b_degrees": [
+      90,
+      0
+    ],
+    "ease": "15 percent quadratic seam ramps; angle=acos((1-2*q)/sqrt(2))-pi/4",
+    "a_gain": "1-ease**3",
+    "b_gain": "1-(1-ease)**3",
+    "default_frames": 60,
+    "default_seconds": 1.008
+  },
+  "bit_sha256": "bbf231cf603e4a1930dc14a23fea33bbc962c1a644d24ba1cbdc42b01bdb4f73",
+  "limitations": [
+    "No board download/test",
+    "SDRAM app-interface simulation model; encrypted full-chain simulation not proven",
+    "Inherited external IO timing budget not fully constrained/verified",
+    "Motion peak reduced; LCD response and physical ghosting reduction not measured",
+    "PHOTO retains baseline four-entry limit; 32-entry sorted library/menu/preload are separate work"
+  ]
+}

@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Fri Oct  9 21:17:35 2026
+# Process ID: 39076
+# Current directory: E:/Desktop/FPGA/temp/m0_player_release_work/build/sim
+# Command line: xsim.exe -log tb_fat32_bad_bmp.log -mode tcl -source {xsim.dir/tb_fat32_bad_bmp/xsim_script.tcl}
+# Log file: E:/Desktop/FPGA/temp/m0_player_release_work/build/sim/tb_fat32_bad_bmp.log
+# Journal file: E:/Desktop/FPGA/temp/m0_player_release_work/build/sim\xsim.jou
+# Running On: Lin-s-desktop, OS: Windows, CPU Frequency: 3094 MHz, CPU Physical cores: 16, Host memory: 16849 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_fat32_bad_bmp/xsim_script.tcl
+# xsim {tb_fat32_bad_bmp} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS BMP rejection case 3 error 7
+$finish called at time : 16850 ns : File "E:/Desktop/FPGA/temp/m0_player_release_work/tb/tb_fat32.sv" Line 112
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Oct  9 21:17:37 2026...

@@ -1,0 +1,145 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Fri Oct  9 21:22:13 2026
+# Process ID: 51664
+# Current directory: E:/Desktop/FPGA/temp/m0_player_release_work/build/sim
+# Command line: xsim.exe -log tb_cube_live.log -mode tcl -source {xsim.dir/tb_cube_live/xsim_script.tcl}
+# Log file: E:/Desktop/FPGA/temp/m0_player_release_work/build/sim/tb_cube_live.log
+# Journal file: E:/Desktop/FPGA/temp/m0_player_release_work/build/sim\xsim.jou
+# Running On: Lin-s-desktop, OS: Windows, CPU Frequency: 3094 MHz, CPU Physical cores: 16, Host memory: 16849 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_cube_live/xsim_script.tcl
+# xsim {tb_cube_live} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+CHECK cube live frame=1 phase=0 seam=640 raw=307200
+CHECK cube live frame=2 phase=0 seam=640 raw=307200
+CHECK cube live frame=3 phase=0 seam=640 raw=307200
+CHECK cube live frame=4 phase=2 seam=639 raw=309104
+CHECK cube live frame=5 phase=4 seam=637 raw=325932
+CHECK cube live frame=6 phase=6 seam=634 raw=352048
+CHECK cube live frame=7 phase=8 seam=629 raw=391952
+CHECK cube live frame=8 phase=10 seam=623 raw=415612
+CHECK cube live frame=9 phase=12 seam=615 raw=432208
+CHECK cube live frame=10 phase=14 seam=606 raw=437416
+CHECK cube live frame=11 phase=16 seam=595 raw=443860
+CHECK cube live frame=12 phase=18 seam=584 raw=441872
+CHECK cube live frame=13 phase=20 seam=571 raw=445448
+CHECK cube live frame=14 phase=22 seam=558 raw=446540
+CHECK cube live frame=15 phase=24 seam=546 raw=447808
+CHECK cube live frame=16 phase=26 seam=533 raw=446704
+CHECK cube live frame=17 phase=28 seam=521 raw=445288
+CHECK cube live frame=18 phase=30 seam=508 raw=447356
+CHECK cube live frame=19 phase=32 seam=496 raw=445672
+CHECK cube live frame=20 phase=34 seam=483 raw=443948
+CHECK cube live frame=21 phase=36 seam=471 raw=444188
+CHECK cube live frame=22 phase=38 seam=458 raw=445520
+CHECK cube live frame=23 phase=40 seam=445 raw=445684
+CHECK cube live frame=24 phase=42 seam=433 raw=443688
+CHECK cube live frame=25 phase=44 seam=420 raw=443652
+CHECK cube live frame=26 phase=46 seam=408 raw=444944
+CHECK cube live frame=27 phase=48 seam=395 raw=444696
+CHECK cube live frame=28 phase=50 seam=383 raw=442572
+CHECK cube live frame=29 phase=52 seam=370 raw=443516
+CHECK cube live frame=30 phase=54 seam=358 raw=443096
+CHECK cube live frame=31 phase=56 seam=345 raw=442920
+CHECK cube live frame=32 phase=58 seam=333 raw=443476
+CHECK cube live frame=33 phase=60 seam=320 raw=441544
+CHECK cube live frame=34 phase=62 seam=307 raw=442988
+CHECK cube live frame=35 phase=64 seam=295 raw=443240
+CHECK cube live frame=36 phase=66 seam=282 raw=442944
+CHECK cube live frame=37 phase=68 seam=270 raw=443340
+CHECK cube live frame=38 phase=70 seam=257 raw=442612
+CHECK cube live frame=39 phase=72 seam=245 raw=444728
+CHECK cube live frame=40 phase=74 seam=232 raw=444808
+CHECK cube live frame=41 phase=76 seam=220 raw=444200
+CHECK cube live frame=42 phase=78 seam=207 raw=443984
+CHECK cube live frame=43 phase=80 seam=195 raw=445724
+CHECK cube live frame=44 phase=82 seam=182 raw=445176
+CHECK cube live frame=45 phase=84 seam=169 raw=444484
+CHECK cube live frame=46 phase=86 seam=157 raw=443896
+CHECK cube live frame=47 phase=88 seam=144 raw=445320
+CHECK cube live frame=48 phase=90 seam=132 raw=446884
+CHECK cube live frame=49 phase=92 seam=119 raw=445888
+CHECK cube live frame=50 phase=94 seam=107 raw=447116
+CHECK cube live frame=51 phase=96 seam=94 raw=447592
+CHECK cube live frame=52 phase=98 seam=82 raw=446156
+CHECK cube live frame=53 phase=100 seam=69 raw=446016
+CHECK cube live frame=54 phase=102 seam=56 raw=440456
+CHECK cube live frame=55 phase=104 seam=45 raw=443872
+CHECK cube live frame=56 phase=106 seam=34 raw=438872
+CHECK cube live frame=57 phase=108 seam=25 raw=432480
+CHECK cube live frame=58 phase=110 seam=17 raw=411504
+CHECK cube live frame=59 phase=112 seam=11 raw=393360
+CHECK cube live frame=60 phase=114 seam=6 raw=352892
+CHECK cube live frame=61 phase=116 seam=3 raw=321312
+CHECK cube live frame=62 phase=118 seam=1 raw=309104
+CHECK cube live frame=64 phase=0 seam=640 raw=307200
+CHECK cube live frame=65 phase=2 seam=639 raw=309104
+CHECK cube live frame=66 phase=4 seam=637 raw=325932
+CHECK cube live frame=67 phase=6 seam=634 raw=352048
+CHECK cube live frame=68 phase=8 seam=629 raw=391952
+CHECK cube live frame=69 phase=10 seam=623 raw=415612
+CHECK cube live frame=70 phase=12 seam=615 raw=432208
+CHECK cube live frame=71 phase=14 seam=606 raw=437416
+CHECK cube live frame=72 phase=16 seam=595 raw=443860
+CHECK cube live frame=73 phase=18 seam=584 raw=441872
+CHECK cube live frame=74 phase=20 seam=571 raw=445448
+CHECK cube live frame=75 phase=22 seam=558 raw=446540
+CHECK cube live frame=76 phase=24 seam=546 raw=447808
+CHECK cube live frame=77 phase=26 seam=533 raw=446704
+CHECK cube live frame=78 phase=28 seam=521 raw=445288
+CHECK cube live frame=79 phase=30 seam=508 raw=447356
+CHECK cube live frame=80 phase=32 seam=496 raw=445672
+CHECK cube live frame=81 phase=34 seam=483 raw=443948
+CHECK cube live frame=82 phase=36 seam=471 raw=444188
+CHECK cube live frame=83 phase=38 seam=458 raw=445520
+CHECK cube live frame=84 phase=40 seam=445 raw=445684
+CHECK cube live frame=85 phase=42 seam=433 raw=443688
+CHECK cube live frame=86 phase=44 seam=420 raw=443652
+CHECK cube live frame=87 phase=46 seam=408 raw=444944
+CHECK cube live frame=88 phase=48 seam=395 raw=444696
+CHECK cube live frame=89 phase=50 seam=383 raw=442572
+CHECK cube live frame=90 phase=52 seam=370 raw=443516
+CHECK cube live frame=91 phase=54 seam=358 raw=443096
+CHECK cube live frame=92 phase=56 seam=345 raw=442920
+CHECK cube live frame=93 phase=58 seam=333 raw=443476
+CHECK cube live frame=94 phase=60 seam=320 raw=441544
+CHECK cube live frame=95 phase=62 seam=307 raw=442988
+CHECK cube live frame=96 phase=64 seam=295 raw=443240
+CHECK cube live frame=97 phase=66 seam=282 raw=442944
+CHECK cube live frame=98 phase=68 seam=270 raw=443340
+CHECK cube live frame=99 phase=70 seam=257 raw=442612
+CHECK cube live frame=100 phase=72 seam=245 raw=444728
+CHECK cube live frame=101 phase=74 seam=232 raw=444808
+CHECK cube live frame=102 phase=76 seam=220 raw=444200
+CHECK cube live frame=103 phase=78 seam=207 raw=443984
+CHECK cube live frame=104 phase=80 seam=195 raw=445724
+CHECK cube live frame=105 phase=82 seam=182 raw=445176
+CHECK cube live frame=106 phase=84 seam=169 raw=444484
+CHECK cube live frame=107 phase=86 seam=157 raw=443896
+CHECK cube live frame=108 phase=88 seam=144 raw=445320
+CHECK cube live frame=109 phase=90 seam=132 raw=446884
+CHECK cube live frame=110 phase=92 seam=119 raw=445888
+CHECK cube live frame=111 phase=94 seam=107 raw=447116
+CHECK cube live frame=112 phase=96 seam=94 raw=447592
+CHECK cube live frame=113 phase=98 seam=82 raw=446156
+CHECK cube live frame=114 phase=100 seam=69 raw=446016
+CHECK cube live frame=115 phase=102 seam=56 raw=440456
+CHECK cube live frame=116 phase=104 seam=45 raw=443872
+CHECK cube live frame=117 phase=106 seam=34 raw=438872
+CHECK cube live frame=118 phase=108 seam=25 raw=432480
+CHECK cube live frame=119 phase=110 seam=17 raw=411504
+CHECK cube live frame=120 phase=112 seam=11 raw=393360
+CHECK cube live frame=121 phase=114 seam=6 raw=352892
+CHECK cube live frame=122 phase=116 seam=3 raw=321312
+CHECK cube live frame=123 phase=118 seam=1 raw=309104
+PASS continuous cube timing: 120 animated full frames, both buffer handoffs, exact RGB, endpoint ACK, direct mode, no reset/tearing/underflow
+$finish called at time : 2116769240 ns : File "E:/Desktop/FPGA/temp/m0_player_release_work/tb/tb_cube_live.sv" Line 167
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:12:30 . Memory (MB): peak = 207.133 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 10016 KB (Peak: 10016 KB), Simulation CPU Usage: 340327 ms
+INFO: [Common 17-206] Exiting xsim at Fri Oct  9 21:34:45 2026...

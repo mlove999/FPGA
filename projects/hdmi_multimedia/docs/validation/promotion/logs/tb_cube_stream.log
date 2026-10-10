@@ -1,0 +1,34 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Fri Oct  9 21:18:33 2026
+# Process ID: 21876
+# Current directory: E:/Desktop/FPGA/temp/m0_player_release_work/build/sim
+# Command line: xsim.exe -log tb_cube_stream.log -mode tcl -source {xsim.dir/tb_cube_stream/xsim_script.tcl}
+# Log file: E:/Desktop/FPGA/temp/m0_player_release_work/build/sim/tb_cube_stream.log
+# Journal file: E:/Desktop/FPGA/temp/m0_player_release_work/build/sim\xsim.jou
+# Running On: Lin-s-desktop, OS: Windows, CPU Frequency: 3094 MHz, CPU Physical cores: 16, Host memory: 16849 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_cube_stream/xsim_script.tcl
+# xsim {tb_cube_stream} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS cube full frame phase=0 seam=640 reads=307200: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=1 seam=640 reads=307200: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=4 seam=637 reads=325932: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=30 seam=508 reads=447356: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=59 seam=326 reads=443368: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=60 seam=320 reads=441544: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=61 seam=314 reads=443072: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=90 seam=132 reads=446884: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=116 seam=3 reads=321312: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=119 seam=0 reads=307200: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube full frame phase=120 seam=0 reads=307200: 307200 exact pixels, bounded full-res UV, fade, no underflow
+PASS cube stream: adjacent Y-rotated faces, full-resolution mapping, gains, page boundaries, buffer directions and stalls
+$finish called at time : 180426960 ns : File "E:/Desktop/FPGA/temp/m0_player_release_work/tb/tb_cube_stream.sv" Line 124
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:01:29 . Memory (MB): peak = 207.461 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 9932 KB (Peak: 9932 KB), Simulation CPU Usage: 31311 ms
+INFO: [Common 17-206] Exiting xsim at Fri Oct  9 21:20:04 2026...
